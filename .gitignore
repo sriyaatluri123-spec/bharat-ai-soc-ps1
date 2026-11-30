@@ -13,3 +13,4 @@ models/*.hef
 data/cache*
 *.log
 .cache/
+models/*_calib.npy

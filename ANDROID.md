@@ -72,4 +72,4 @@ Run on the phone (Termux):
 python benchmarks/benchmark_pi5.py
 ```
 
-The script labels the host as Arm and writes `results/benchmark_arm_*.json`. Laptop numbers in `results/benchmark_x86_dev_*.json` are **not** Arm figures. In the report, anything not yet measured on the phone or a Pi 5 is marked `[TO MEASURE ON ARM]`.
+The script labels the host as Arm and writes `results/benchmark_arm_*.json`. Laptop numbers in `results/benchmark_x86_dev_*.json` are **not** Arm figures. For RAM and power on the phone, run `python scripts/measure_phone.py` in Termux (see README). In the report, RAM and power are listed as to be measured until that run is done.

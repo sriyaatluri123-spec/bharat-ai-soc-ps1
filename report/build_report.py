@@ -102,6 +102,8 @@ def content(m, q, d):
     int8 = m["int8"]
     fp_mb = int8["fp32_bytes"] / 1e6
     iq_mb = int8["int8_bytes"] / 1e6
+    sc = j("split_composition.json")
+    h = m["history"]
     B = []
     A = B.append
 
@@ -121,7 +123,7 @@ def content(m, q, d):
         f"**{m['n_classes']} classes**: diseases of wheat, rice, sugarcane, corn and 13 fruit/vegetable crops, plus 102 insect pests.",
         f"**{iq_mb:.2f} MB INT8 MobileNetV2** (ONNX), {fp_mb / iq_mb:.1f}× smaller than the {fp_mb:.2f} MB FP32 model, with a {100 * (s['test_overall']['top1'] - q['test_overall']['top1']):.1f} pp drop in overall accuracy.",
         f"**{ARM_LATENCY} per image** vision latency on the Arm Android phone (INT8, measured in the running app).",
-        f"**INT8 test accuracy**: {p1(q['test_Rice']['top1'])} rice, {p1(q['test_Sugarcane']['top1'])} sugarcane, {p1(q['test_Corn']['top1'])} corn, {p1(q['test_Wheat']['top1'])} wheat; {p1(q['test_overall']['top1'])} overall across all {m['n_classes']} classes.",
+        f"**INT8 test accuracy** (per-crop test slices, Table 7): {p1(q['test_Rice']['top1'])} rice, {p1(q['test_Sugarcane']['top1'])} sugarcane, {p1(q['test_Corn']['top1'])} corn, {p1(q['test_Wheat']['top1'])} wheat; {p1(q['test_overall']['top1'])} overall across all {m['n_classes']} classes.",
         "**Safety first**: an uncertainty gate sends low-confidence or severe cases to the nearest Krishi Vigyan Kendra (KVK). Pesticide advice is limited to CIBRC-approved products at label dose.",
     ]))
 
@@ -180,22 +182,57 @@ def content(m, q, d):
         ["AgML / GDFC-YOLO wheat", f"{src['Wheat_AgML_Detection']:,}", "Wheat disease images (Ma 2024; Qian et al. 2025); category IDs checked against the paper."],
         ["IP102 v1.1 (official split)", f"{src['IP102']:,}", "102 insect pest species; cereal pests were up-weighted."],
     ], "Table 4. Image sources actually used, with counts from the unified index.", [2.6, 1.0, 3.1]))
-    A(("p", f"Splits: {tot['train']:,} train / {tot['val']:,} validation / {tot['test']:,} test (stratified 75/10/15). "
-            f"Official splits are kept where they exist: IP102 test ({tot['test_pest']:,} images) and the PlantDoc "
-            f"field test ({tot['test_field_plantdoc']} real-field images). Millet data could not be obtained, so millet "
-            "accuracy is not reported."))
+    A(("p", f"Splits: {tot['train']:,} train / {tot['val']:,} validation / {tot['test']:,} test. Official splits are "
+            f"kept where they exist: the IP102 official validation split ({sc['val']['ip102_official_val']:,} images) is "
+            f"added to validation, the IP102 official test split ({sc['test_pest']['ip102_official_test']:,} images) and "
+            f"the PlantDoc official test split ({tot['test_field_plantdoc']} real-field images) are held out. All other "
+            "images are split per class with a 10% validation and 12% test fraction. No image path appears in both "
+            "train and any evaluation split. Millet data could not be obtained, so millet accuracy is not reported."))
+    A(("p", f"Evaluation sets used in Section 12: the overall test set ({tot['test']:,} images, which includes "
+            f"{sc['test']['by_group']['Pests']:,} IP102 images but not the IP102 official test); the pest test set "
+            f"({tot['test_pest']:,} images = {sc['test_pest']['ip102_official_test']:,} IP102 official test + "
+            f"{sc['test_pest']['from_stratified_test']:,} pest images from the overall test set); and per-crop test slices, "
+            "which take a crop's images from the overall test set plus any PlantDoc official-test images of that crop "
+            f"(Corn: {sc['test_Corn']['n']} = {sc['test']['by_group']['Corn']} + {sc['test_Corn']['by_source']['PlantDoc (official test)']} PlantDoc field images; "
+            f"Fruits / vegetables: {sc['test_Fruits_Vegetables_Others']['n']:,} = {sc['test']['by_group']['Fruits_Vegetables_Others']:,} + "
+            f"{sc['test_Fruits_Vegetables_Others']['by_source']['PlantDoc (official test)']})."))
 
     A(("h1", "5. Vision Model Architecture and Training"))
     A(("p", "The vision model is MobileNetV2, chosen because it is compact, Hailo-friendly and practical on a "
             "phone CPU. The network is initialised from ImageNet weights, takes a static 1×3×224×224 input, "
             "and is trained with a two-stage recipe: the backbone is first frozen, then the last six inverted-"
-            "residual blocks are fine-tuned. The training budget is about 15–25 minutes on a CPU. A "
-            "WeightedRandomSampler emphasises wheat, rice, sugarcane, corn and cereal pests, as described above."))
-    A(("p", "Exports used in this submission are `models/crop_pest_vision.pt`, `crop_pest_vision_fp32.onnx` "
-            "(ONNX opset 13, input name `input`, output name `logits`) and the deployed "
+            "residual blocks are fine-tuned. A WeightedRandomSampler emphasises wheat, rice, sugarcane, corn and "
+            "cereal pests, as described above."))
+    A(("p", f"Training ran on a CPU under a fixed 22-minute training budget, which stopped it after "
+            f"{len(h['val_acc'])} epochs: two with the backbone frozen and one fine-tuning epoch (the plan allowed "
+            "up to four). Each epoch draws 18,000 weighted samples, so the model saw about "
+            f"{18000 * len(h['val_acc']):,} sampled images, fewer than one pass over the {tot['train']:,}-image training set. "
+            "The model is therefore under-trained, and longer training is the first item for the next phase."))
+    A(("p", f"**Why validation accuracy (best {100 * m['best_val_acc']:.2f}%) is below test accuracy ({p1(s['test_overall']['top1'])} FP32).** "
+            "The two numbers are measured on sets with very different mixes of easy and hard classes, not on "
+            "comparable data:"))
+    A(("bullets", [
+        f"The per-epoch validation value in Figure 2 uses a {sc['in_training_val_subset']['n']:,}-image class-balanced "
+        f"subset of the validation split (to keep epochs fast). Because 102 of the 167 classes are insect pests, "
+        f"{sc['in_training_val_subset']['by_group']['Pests']:,} of those {sc['in_training_val_subset']['n']:,} images are pests, the hardest group.",
+        f"On the full validation split ({s['val']['n']:,} images), evaluated after training, top-1 is {p1(s['val']['top1'])}. "
+        f"This split is still {100 * s['val']['by_group']['Pests']['n'] / s['val']['n']:.0f}% pests "
+        f"({s['val']['by_group']['Pests']['n']:,} images), because the IP102 official validation split was added to it.",
+        f"The overall test set is only {100 * s['test_overall']['by_group']['Pests']['n'] / s['test_overall']['n']:.0f}% pests "
+        f"({s['test_overall']['by_group']['Pests']['n']:,} of {s['test_overall']['n']:,}), and most of the rest are PlantVillage lab leaves, which are easy.",
+        "Per group, validation and test agree closely (FP32 top-1, full validation vs test): "
+        + "; ".join(f"{lbl} {p1(s['val']['by_group'][k]['top1'])} vs {p1(s['test_overall']['by_group'][k]['top1'])}"
+                    for lbl, k in [("pests", "Pests"), ("wheat", "Wheat"), ("rice", "Rice"), ("sugarcane", "Sugarcane"),
+                                   ("corn", "Corn"), ("fruits / vegetables", "Fruits_Vegetables_Others")])
+        + ". Each group agrees within about 2.5 points, so the gap comes from the class mix, not from leakage (no image is shared between train and any evaluation split).",
+    ]))
+    A(("p", "Exports included in the repository are `models/crop_pest_vision.pt`, `crop_pest_vision_fp32.onnx` "
+            "(ONNX opset 13, input name `input`, output name `logits`), its shape-inferred copy "
+            "`crop_pest_vision_fp32_prep.onnx` (the input to INT8 quantisation) and the deployed "
             "`crop_pest_vision_int8.onnx`. A 100-image calibration folder, `models/hailo_calib/`, is included "
-            "for a later Hailo HEF compile. Training and validation curves are shown in Figure 2."))
-    A(("fig", RESULTS / "training_curves.png", 6.0, "Figure 2. Training and validation loss and accuracy per epoch (two-stage fine-tuning)."))
+            "for a later Hailo HEF compile; `bash vision/compile_hailo_hef.sh --check` validates these inputs "
+            "without the Hailo compiler. Training and validation curves are shown in Figure 2."))
+    A(("fig", RESULTS / "training_curves.png", 6.0, "Figure 2. Training and validation loss and accuracy per epoch (two-stage fine-tuning). The validation curve uses the 2,000-image class-balanced subset described above."))
 
     A(("h1", "6. INT8 Quantisation"))
     A(("p", "The deployed phone model is produced by static post-training quantisation (PTQ) to INT8 in the "
@@ -290,7 +327,16 @@ def content(m, q, d):
         row("Corn", "test_Corn"), row("Fruits / vegetables", "test_Fruits_Vegetables_Others"),
         row("Insect pests (IP102)", "test_pest"), row("Field images (PlantDoc)", "test_field_plantdoc"),
         row("Overall (167 classes)", "test_overall"),
-    ], f"Table 7. FP32 vs INT8 accuracy. Overall top-3 accuracy (FP32): {p1(s['test_overall']['top3'])}.", [2.0, 0.85, 0.95, 0.95, 0.75, 1.2]))
+    ], f"Table 7. FP32 vs INT8 accuracy on the evaluation sets defined in Section 4. The Corn and Fruits / vegetables slices include PlantDoc field images; the pest set includes the IP102 official test. Overall top-3 accuracy (FP32): {p1(s['test_overall']['top3'])}.", [2.0, 0.85, 0.95, 0.95, 0.75, 1.2]))
+    def grow(lbl, k):
+        f, i = s["test_overall"]["by_group"][k], q["test_overall"]["by_group"][k]
+        return [lbl, f"{i['n']:,}", p1(f["top1"]), f"**{p1(i['top1'])}**", f"{100 * (i['top1'] - f['top1']):+.1f}", p1(i["macro_f1"])]
+    A(("p", "For reference, Table 8 breaks the overall test set down by crop group. It has no PlantDoc field "
+            "images and no IP102 official-test images, so the Corn, Fruits / vegetables and Pests counts differ from Table 7."))
+    A(("table", ["Group (overall test)", "Images", "FP32 top-1", "INT8 top-1", "Δ (pp)", "INT8 macro-F1"], [
+        grow("Wheat", "Wheat"), grow("Rice", "Rice"), grow("Sugarcane", "Sugarcane"), grow("Corn", "Corn"),
+        grow("Fruits / vegetables", "Fruits_Vegetables_Others"), grow("Insect pests", "Pests"),
+    ], "Table 8. Overall test set by crop group, FP32 vs INT8.", [2.0, 0.85, 0.95, 0.95, 0.75, 1.2]))
     A(("fig", FIG / "accuracy_fp32_vs_int8.png", 6.5, "Figure 4. Top-1 accuracy by test split, FP32 versus deployed INT8."))
     A(("p", "Quantisation cuts model size by 3.5× while overall accuracy drops by only about one point. "
             "The confusion matrix shows that crop groups are rarely confused with each other; most errors "
@@ -300,12 +346,12 @@ def content(m, q, d):
         ["Vision model", "MobileNetV2, INT8 ONNX, 167 classes"],
         ["Model size", f"{iq_mb:.2f} MB INT8 (FP32: {fp_mb:.2f} MB)"],
         ["Vision inference latency (Arm Android phone)", f"{ARM_LATENCY} per image, measured in the running app"],
-        ["On-device RAM (Arm phone)", "To be measured in the next phase"],
-        ["On-device power (Arm phone)", "To be measured in the next phase"],
+        ["On-device RAM (Arm phone)", "To be measured in the next phase (scripts/measure_phone.py)"],
+        ["On-device power (Arm phone)", "To be measured in the next phase (scripts/measure_phone.py)"],
         ["Llama 3.2 1B latency / RAM / power", "To be measured in the next phase, after the ExecuTorch .pte is loaded on the Arm target"],
         ["Network required", "None (airplane mode)"],
         ["Languages", "English, Hindi, Telugu, Punjabi"],
-    ], "Table 8. Deployment and performance summary. Unmeasured Arm metrics are left to the next phase.", [3.2, 3.5]))
+    ], "Table 9. Deployment and performance summary. Unmeasured Arm metrics are left to the next phase.", [3.2, 3.5]))
     A(("p", "Usability of the complete application was checked in the offline phone demo: a user can capture "
             "or select a photo, read the class, confidence and severity overlay, switch among the four "
             "languages, and see the KVK banner when the gate is triggered — all without a network connection."))
@@ -317,7 +363,8 @@ def content(m, q, d):
         f"**Pest recognition**. Top-1 accuracy across 102 IP102 classes is {p1(q['test_pest']['top1'])}. Confusions remain among visually similar insects.",
         "**Millets** are not yet covered, because a usable millet dataset could not be obtained.",
         "**Llama 3.2 1B** is prepared as an ExecuTorch path but is not yet loaded on the phone; Phase 1 advice is the grounded knowledge base.",
-        "**RAM and power** on the Arm phone, and a full end-to-end pipeline time that includes optional Llama generation, will be measured in the next phase.",
+        "**Short training**. The vision model was trained for only 3 epochs under a 22-minute CPU budget (Section 5). Longer training on a GPU, with validation on the full split each epoch, is expected to raise accuracy, especially for pests and wheat.",
+        "**RAM and power** on the Arm phone, and a full end-to-end pipeline time that includes optional Llama generation, will be measured in the next phase. `scripts/measure_phone.py` is included for this: in Termux it records inference latency, process RAM (VmRSS / VmHWM from /proc/self/status) and battery current from `termux-battery-status`, and writes `results/phone_measure.json`.",
         "**Raspberry Pi 5 + Hailo AI HAT+** remains a field-kiosk option: the HEF calibration set is ready, and the two pipelines will be documented separately if that hardware is used.",
         "**Wheat macro-F1** is low relative to top-1 accuracy, which points to uneven per-class performance inside the wheat group and is a target for more balanced data and training.",
     ]))

@@ -14,7 +14,7 @@ We built an offline Field Assistant that lets a farmer photograph a leaf or pest
 - **167 classes**: diseases of wheat, rice, sugarcane, corn and 13 fruit/vegetable crops, plus 102 insect pests.
 - **2.82 MB INT8 MobileNetV2** (ONNX), 3.5× smaller than the 9.72 MB FP32 model, with a 1.2 pp drop in overall accuracy.
 - **~28–30 ms per image** vision latency on the Arm Android phone (INT8, measured in the running app).
-- **INT8 test accuracy**: 82.8% rice, 85.9% sugarcane, 88.7% corn, 73.0% wheat; 68.6% overall across all 167 classes.
+- **INT8 test accuracy** (per-crop test slices, Table 7): 82.8% rice, 85.9% sugarcane, 88.7% corn, 73.0% wheat; 68.6% overall across all 167 classes.
 - **Safety first**: an uncertainty gate sends low-confidence or severe cases to the nearest Krishi Vigyan Kendra (KVK). Pesticide advice is limited to CIBRC-approved products at label dose.
 
 ## 2. Problem and Solution Overview
@@ -80,17 +80,28 @@ The official optional sources PlantVillage and IP102, together with the PlantDoc
 
 *Table 4. Image sources actually used, with counts from the unified index.*
 
-Splits: 93,061 train / 19,435 validation / 14,317 test (stratified 75/10/15). Official splits are kept where they exist: IP102 test (28,030 images) and the PlantDoc field test (236 real-field images). Millet data could not be obtained, so millet accuracy is not reported.
+Splits: 93,061 train / 19,435 validation / 14,317 test. Official splits are kept where they exist: the IP102 official validation split (7,508 images) is added to validation, the IP102 official test split (22,619 images) and the PlantDoc official test split (236 real-field images) are held out. All other images are split per class with a 10% validation and 12% test fraction. No image path appears in both train and any evaluation split. Millet data could not be obtained, so millet accuracy is not reported.
+
+Evaluation sets used in Section 12: the overall test set (14,317 images, which includes 5,411 IP102 images but not the IP102 official test); the pest test set (28,030 images = 22,619 IP102 official test + 5,411 pest images from the overall test set); and per-crop test slices, which take a crop's images from the overall test set plus any PlantDoc official-test images of that crop (Corn: 530 = 504 + 26 PlantDoc field images; Fruits / vegetables: 6,502 = 6,292 + 210).
 
 ## 5. Vision Model Architecture and Training
 
-The vision model is MobileNetV2, chosen because it is compact, Hailo-friendly and practical on a phone CPU. The network is initialised from ImageNet weights, takes a static 1×3×224×224 input, and is trained with a two-stage recipe: the backbone is first frozen, then the last six inverted-residual blocks are fine-tuned. The training budget is about 15–25 minutes on a CPU. A WeightedRandomSampler emphasises wheat, rice, sugarcane, corn and cereal pests, as described above.
+The vision model is MobileNetV2, chosen because it is compact, Hailo-friendly and practical on a phone CPU. The network is initialised from ImageNet weights, takes a static 1×3×224×224 input, and is trained with a two-stage recipe: the backbone is first frozen, then the last six inverted-residual blocks are fine-tuned. A WeightedRandomSampler emphasises wheat, rice, sugarcane, corn and cereal pests, as described above.
 
-Exports used in this submission are `models/crop_pest_vision.pt`, `crop_pest_vision_fp32.onnx` (ONNX opset 13, input name `input`, output name `logits`) and the deployed `crop_pest_vision_int8.onnx`. A 100-image calibration folder, `models/hailo_calib/`, is included for a later Hailo HEF compile. Training and validation curves are shown in Figure 2.
+Training ran on a CPU under a fixed 22-minute training budget, which stopped it after 3 epochs: two with the backbone frozen and one fine-tuning epoch (the plan allowed up to four). Each epoch draws 18,000 weighted samples, so the model saw about 54,000 sampled images, fewer than one pass over the 93,061-image training set. The model is therefore under-trained, and longer training is the first item for the next phase.
 
-![Figure 2. Training and validation loss and accuracy per epoch (two-stage fine-tuning).](../results/training_curves.png)
+**Why validation accuracy (best 54.25%) is below test accuracy (69.8% FP32).** The two numbers are measured on sets with very different mixes of easy and hard classes, not on comparable data:
 
-*Figure 2. Training and validation loss and accuracy per epoch (two-stage fine-tuning).*
+- The per-epoch validation value in Figure 2 uses a 2,000-image class-balanced subset of the validation split (to keep epochs fast). Because 102 of the 167 classes are insect pests, 1,211 of those 2,000 images are pests, the hardest group.
+- On the full validation split (19,435 images), evaluated after training, top-1 is 59.1%. This split is still 62% pests (12,013 images), because the IP102 official validation split was added to it.
+- The overall test set is only 38% pests (5,411 of 14,317), and most of the rest are PlantVillage lab leaves, which are easy.
+- Per group, validation and test agree closely (FP32 top-1, full validation vs test): pests 42.6% vs 42.7%; wheat 77.6% vs 76.1%; rice 84.9% vs 87.4%; sugarcane 89.7% vs 87.9%; corn 89.3% vs 90.9%; fruits / vegetables 86.5% vs 87.0%. Each group agrees within about 2.5 points, so the gap comes from the class mix, not from leakage (no image is shared between train and any evaluation split).
+
+Exports included in the repository are `models/crop_pest_vision.pt`, `crop_pest_vision_fp32.onnx` (ONNX opset 13, input name `input`, output name `logits`), its shape-inferred copy `crop_pest_vision_fp32_prep.onnx` (the input to INT8 quantisation) and the deployed `crop_pest_vision_int8.onnx`. A 100-image calibration folder, `models/hailo_calib/`, is included for a later Hailo HEF compile; `bash vision/compile_hailo_hef.sh --check` validates these inputs without the Hailo compiler. Training and validation curves are shown in Figure 2.
+
+![Figure 2. Training and validation loss and accuracy per epoch (two-stage fine-tuning). The validation curve uses the 2,000-image class-balanced subset described above.](../results/training_curves.png)
+
+*Figure 2. Training and validation loss and accuracy per epoch (two-stage fine-tuning). The validation curve uses the 2,000-image class-balanced subset described above.*
 
 ## 6. INT8 Quantisation
 
@@ -174,7 +185,20 @@ Accuracy is reported on held-out test data. INT8 is the model deployed on the ph
 | Field images (PlantDoc) | 236 | 28.4% | **20.3%** | -8.1 | 8.4% |
 | Overall (167 classes) | 14,317 | 69.8% | **68.6%** | -1.2 | 50.5% |
 
-*Table 7. FP32 vs INT8 accuracy. Overall top-3 accuracy (FP32): 82.8%.*
+*Table 7. FP32 vs INT8 accuracy on the evaluation sets defined in Section 4. The Corn and Fruits / vegetables slices include PlantDoc field images; the pest set includes the IP102 official test. Overall top-3 accuracy (FP32): 82.8%.*
+
+For reference, Table 8 breaks the overall test set down by crop group. It has no PlantDoc field images and no IP102 official-test images, so the Corn, Fruits / vegetables and Pests counts differ from Table 7.
+
+| Group (overall test) | Images | FP32 top-1 | INT8 top-1 | Δ (pp) | INT8 macro-F1 |
+| --- | --- | --- | --- | --- | --- |
+| Wheat | 853 | 76.1% | **73.0%** | -3.0 | 15.6% |
+| Rice | 917 | 87.4% | **82.8%** | -4.6 | 26.1% |
+| Sugarcane | 340 | 87.9% | **85.9%** | -2.1 | 48.0% |
+| Corn | 504 | 90.9% | **91.1%** | +0.2 | 30.3% |
+| Fruits / vegetables | 6,292 | 87.0% | **86.9%** | -0.1 | 36.4% |
+| Insect pests | 5,411 | 42.7% | **41.1%** | -1.7 | 23.6% |
+
+*Table 8. Overall test set by crop group, FP32 vs INT8.*
 
 ![Figure 4. Top-1 accuracy by test split, FP32 versus deployed INT8.](../report/figures/accuracy_fp32_vs_int8.png)
 
@@ -191,13 +215,13 @@ Quantisation cuts model size by 3.5× while overall accuracy drops by only about
 | Vision model | MobileNetV2, INT8 ONNX, 167 classes |
 | Model size | 2.82 MB INT8 (FP32: 9.72 MB) |
 | Vision inference latency (Arm Android phone) | ~28–30 ms per image, measured in the running app |
-| On-device RAM (Arm phone) | To be measured in the next phase |
-| On-device power (Arm phone) | To be measured in the next phase |
+| On-device RAM (Arm phone) | To be measured in the next phase (scripts/measure_phone.py) |
+| On-device power (Arm phone) | To be measured in the next phase (scripts/measure_phone.py) |
 | Llama 3.2 1B latency / RAM / power | To be measured in the next phase, after the ExecuTorch .pte is loaded on the Arm target |
 | Network required | None (airplane mode) |
 | Languages | English, Hindi, Telugu, Punjabi |
 
-*Table 8. Deployment and performance summary. Unmeasured Arm metrics are left to the next phase.*
+*Table 9. Deployment and performance summary. Unmeasured Arm metrics are left to the next phase.*
 
 Usability of the complete application was checked in the offline phone demo: a user can capture or select a photo, read the class, confidence and severity overlay, switch among the four languages, and see the KVK banner when the gate is triggered — all without a network connection.
 
@@ -209,7 +233,8 @@ We are explicit about what Phase 1 does not yet do well, and what will be taken 
 - **Pest recognition**. Top-1 accuracy across 102 IP102 classes is 41.1%. Confusions remain among visually similar insects.
 - **Millets** are not yet covered, because a usable millet dataset could not be obtained.
 - **Llama 3.2 1B** is prepared as an ExecuTorch path but is not yet loaded on the phone; Phase 1 advice is the grounded knowledge base.
-- **RAM and power** on the Arm phone, and a full end-to-end pipeline time that includes optional Llama generation, will be measured in the next phase.
+- **Short training**. The vision model was trained for only 3 epochs under a 22-minute CPU budget (Section 5). Longer training on a GPU, with validation on the full split each epoch, is expected to raise accuracy, especially for pests and wheat.
+- **RAM and power** on the Arm phone, and a full end-to-end pipeline time that includes optional Llama generation, will be measured in the next phase. `scripts/measure_phone.py` is included for this: in Termux it records inference latency, process RAM (VmRSS / VmHWM from /proc/self/status) and battery current from `termux-battery-status`, and writes `results/phone_measure.json`.
 - **Raspberry Pi 5 + Hailo AI HAT+** remains a field-kiosk option: the HEF calibration set is ready, and the two pipelines will be documented separately if that hardware is used.
 - **Wheat macro-F1** is low relative to top-1 accuracy, which points to uneven per-class performance inside the wheat group and is a target for more balanced data and training.
 

@@ -1,0 +1,88 @@
+{
+  "note": "Image counts per split, recomputed from the unified split CSVs written by vision/prepare_datasets.py. 'in_training_val_subset' reproduces the 2,000-image class-balanced cap used by vision/train.py for per-epoch validation.",
+  "val": {
+    "n": 19435,
+    "by_group": {
+      "Fruits_Vegetables_Others": 5246,
+      "Corn": 420,
+      "Rice": 764,
+      "Sugarcane": 282,
+      "Wheat": 710,
+      "Pests": 12013
+    },
+    "ip102_official_val": 7508
+  },
+  "in_training_val_subset": {
+    "n": 2000,
+    "by_group": {
+      "Fruits_Vegetables_Others": 426,
+      "Corn": 52,
+      "Rice": 108,
+      "Sugarcane": 62,
+      "Wheat": 141,
+      "Pests": 1211
+    }
+  },
+  "test": {
+    "n": 14317,
+    "by_group": {
+      "Fruits_Vegetables_Others": 6292,
+      "Corn": 504,
+      "Rice": 917,
+      "Sugarcane": 340,
+      "Wheat": 853,
+      "Pests": 5411
+    }
+  },
+  "test_pest": {
+    "n": 28030,
+    "ip102_official_test": 22619,
+    "from_stratified_test": 5411
+  },
+  "test_Wheat": {
+    "n": 853,
+    "by_source": {
+      "Wheat_AgML_Detection": 437,
+      "Wheat_AgriDrone": 416
+    }
+  },
+  "test_Rice": {
+    "n": 917,
+    "by_source": {
+      "Rice_Sethy_India": 716,
+      "Rice_BacterialFungal_Raw": 201
+    }
+  },
+  "test_Sugarcane": {
+    "n": 340,
+    "by_source": {
+      "Sugarcane_Mendeley_Maharashtra": 40,
+      "Sugarcane_Yaswanth": 300
+    }
+  },
+  "test_Corn": {
+    "n": 530,
+    "by_source": {
+      "PlantVillage": 469,
+      "PlantDoc": 35,
+      "PlantDoc (official test)": 26
+    }
+  },
+  "test_Fruits_Vegetables_Others": {
+    "n": 6502,
+    "by_source": {
+      "PlantDoc": 223,
+      "PlantVillage": 6069,
+      "PlantDoc (official test)": 210
+    }
+  },
+  "train": {
+    "n": 93061
+  },
+  "path_overlap_with_train": {
+    "val": 0,
+    "test": 0,
+    "test_pest": 0,
+    "test_field_plantdoc": 0
+  }
+}
