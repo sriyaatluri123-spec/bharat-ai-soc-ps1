@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+app/uploads/*
+!app/uploads/.gitkeep
+advisory/weights/
+models/*llama*
+models/*.pte
+models/*.hef
+data/cache*
+*.log
+.cache/

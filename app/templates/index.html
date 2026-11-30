@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bharat Field Assistant — offline crop &amp; pest advisory</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <p class="eyebrow">Bharat AI-SoC Challenge 2026–27 · Problem Statement 1</p>
+    <h1>Field Assistant</h1>
+    <p class="sub">Offline crop-disease and pest detection for farmers. Works with no internet — English, हिन्दी, తెలుగు, ਪੰਜਾਬੀ.</p>
+    <p class="meta">Vision: <strong>{{ backend }}</strong> · {{ n_classes }} classes
+      {% if engine_error %}<span class="warn"> · {{ engine_error }}</span>{% endif %}
+    </p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <form id="form" enctype="multipart/form-data">
+        <label class="file">
+          <span>Photograph a leaf, ear, cane or pest</span>
+          <input type="file" name="camera" id="camera" accept="image/*" capture="environment"> <small>Take photo</small><br>
+          <input type="file" name="image" id="image" accept="image/*"> <small>Choose from gallery</small>
+        </label>
+        <label>
+          Language
+          <select name="lang" id="lang">
+            {% for code, name in langs %}
+            <option value="{{ code }}">{{ name }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <button type="submit" id="go">Identify (offline)</button>
+      </form>
+      <p class="hint">Runs entirely on this computer. No photo is uploaded to a cloud API.</p>
+    </section>
+
+    <section id="result" class="panel hidden">
+      <div class="pics">
+        <figure><img id="orig" alt="Uploaded leaf"><figcaption>Photo</figcaption></figure>
+        <figure><img id="over" alt="Severity overlay"><figcaption>Leaf vs lesion overlay</figcaption></figure>
+      </div>
+      <div id="banner" class="banner" hidden></div>
+      <h2 id="title"></h2>
+      <p class="stats" id="stats"></p>
+      <article id="advice" class="advice"></article>
+      <p class="disc" id="disc"></p>
+      <p class="note" id="device"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Team: Sriya Atluri &amp; Gauri Gupta · NIT Delhi · mentor Dr. Dhandapani Vaithiyanathan.</p>
+    <p>Advice is grounded in a curated knowledge base. Pesticide doses are not invented — follow CIBRC labels and your nearest KVK / State Agricultural University.</p>
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

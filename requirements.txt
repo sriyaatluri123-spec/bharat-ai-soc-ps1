@@ -1,0 +1,16 @@
+# Laptop / Pi CPU path. Install torch+torchvision from the official CPU index
+# first on Windows/Linux if you do not already have them:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+numpy
+pillow
+opencv-python-headless
+onnx
+onnxruntime
+scikit-learn
+matplotlib
+flask
+python-docx
+pyyaml
+tqdm
+pandas
+pyarrow

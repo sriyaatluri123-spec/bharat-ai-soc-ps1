@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "name": "plantdoc_field",
+      "path": "/workspace/bharat_arm_ps1/data/plantdoc/PlantDoc-Dataset-master/test/Apple Scab Leaf/1b321015-6e33-4f18-aade-888f4383fe92.jpeg.jpg",
+      "true_label": "Apple___Apple_scab",
+      "pred": "Strawberry___Leaf_scorch",
+      "confidence": 0.1700134575366974,
+      "backend": "onnxint8",
+      "latency_ms": 17.040254000676214,
+      "severity": {
+        "severity_percent": 71.92,
+        "severity_tier": "Severe",
+        "leaf_pixels": 79747,
+        "diseased_pixels": 57354
+      },
+      "escalate": true,
+      "advisory_langs": {
+        "en": "General crop advisory\n\nThe model proposed a class that does not yet have a detailed India-region card. Treat the diagnosis as provisional.\n\nShow this photo to the nearest KVK / ext",
+        "hi": "सामान्य फसल सलाह\n\nइस वर्ग का विस्तृत भारतीय कार्ड अभी नहीं है। निदान को अनंतिम मानें।\n\nछिड़काव से पहले यह फोटो नजदीकी केवीके को दिखाएँ। सलाह हो तो ही अनुमोदित दवा लिखी मात्रा में ड",
+        "te": "సాధారణ పంట సలహా\n\nఈ తరగతికి వివరమైన భారత కార్డు లేదు. నిర్ధారణను తాత్కాలికంగా తీసుకోండి.\n\nస్ప్రేకు ముందు ఈ ఫోటోను సమీప KVKకి చూపండి. సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో ",
+        "pa": "ਆਮ ਫਸਲ ਸਲਾਹ\n\nਇਸ ਸ਼੍ਰੇਣੀ ਦਾ ਵਿਸਥਾਰ ਭਾਰਤੀ ਕਾਰਡ ਹਾਲੇ ਨਹੀਂ ਹੈ। ਪਛਾਣ ਨੂੰ ਅਸਥਾਈ ਮੰਨੋ।\n\nਛਿੜਕਾਅ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਫੋਟੋ ਨਜ਼ਦੀਕੀ ਕੇਵੀਕੇ ਨੂੰ ਵਿਖਾਓ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰ"
+      },
+      "match": false
+    },
+    {
+      "name": "pest",
+      "path": "/workspace/bharat_arm_ps1/data/ip102/extracted/ip102_v1.1/images/00000.jpg",
+      "true_label": "Pest___rice_leaf_roller",
+      "pred": "Pest___brown_plant_hopper",
+      "confidence": 0.17779305577278137,
+      "backend": "onnxint8",
+      "latency_ms": 8.477150000544498,
+      "severity": {
+        "severity_percent": 14.15,
+        "severity_tier": "Mild",
+        "leaf_pixels": 70262,
+        "diseased_pixels": 9945
+      },
+      "escalate": true,
+      "advisory_langs": {
+        "en": "Pest — brown planthopper (BPH)\n\nHoppers at the base, sooty mould and hopper-burn patches. Do not apply a broad-spectrum pyrethroid that kills predators — this often causes a BPH fl",
+        "hi": "Pest — brown planthopper (BPH)\n\nHoppers at the base, sooty mould and hopper-burn patches. Do not apply a broad-spectrum pyrethroid that kills predators — this often causes a BPH fl",
+        "te": "Pest — brown planthopper (BPH)\n\nHoppers at the base, sooty mould and hopper-burn patches. Do not apply a broad-spectrum pyrethroid that kills predators — this often causes a BPH fl",
+        "pa": "Pest — brown planthopper (BPH)\n\nHoppers at the base, sooty mould and hopper-burn patches. Do not apply a broad-spectrum pyrethroid that kills predators — this often causes a BPH fl"
+      },
+      "match": false
+    },
+    {
+      "name": "wheat",
+      "path": "/workspace/bharat_arm_ps1/data/wheat/materialized_agml/Wheat___healthy/WheatAGML_000109.jpg",
+      "true_label": "Wheat___healthy",
+      "pred": "Wheat___healthy",
+      "confidence": 0.9948633313179016,
+      "backend": "onnxint8",
+      "latency_ms": 8.288459999675979,
+      "severity": {
+        "severity_percent": 10.34,
+        "severity_tier": "Mild",
+        "leaf_pixels": 194688,
+        "diseased_pixels": 20130
+      },
+      "escalate": false,
+      "advisory_langs": {
+        "en": "Wheat — no disease detected (healthy)\n\nLeaves and ears look healthy in this photo. Continue routine scouting, especially for yellow rust in cool weeks and aphids around heading.\n\nC",
+        "hi": "गेहूँ — स्वस्थ\n\nLeaves and ears look healthy in this photo. Continue routine scouting, especially for yellow rust in cool weeks and aphids around heading.\n\nखेत में पुष्टि करें। तना",
+        "te": "గోధుమ — ఆరోగ్యంగా\n\nLeaves and ears look healthy in this photo. Continue routine scouting, especially for yellow rust in cool weeks and aphids around heading.\n\nపొలంలో నిర్ధారించండి.",
+        "pa": "ਕਣਕ — ਸਿਹਤਮੰਦ\n\nLeaves and ears look healthy in this photo. Continue routine scouting, especially for yellow rust in cool weeks and aphids around heading.\n\nਖੇਤ ਵਿੱਚ ਪੁਸ਼ਟੀ ਕਰੋ। ਤਣਾ "
+      },
+      "match": true
+    },
+    {
+      "name": "rice",
+      "path": "/workspace/bharat_arm_ps1/data/rice/materialized_sethy/Rice___Tungro/SethyIndia_000867.jpg",
+      "true_label": "Rice___Tungro",
+      "pred": "Rice___Tungro",
+      "confidence": 0.9987879395484924,
+      "backend": "onnxint8",
+      "latency_ms": 6.406317001165007,
+      "severity": {
+        "severity_percent": 5.34,
+        "severity_tier": "Mild",
+        "leaf_pixels": 118668,
+        "diseased_pixels": 6332
+      },
+      "escalate": false,
+      "advisory_langs": {
+        "en": "Rice — tungro virus (leafhopper-borne)\n\nStunted plants, yellow-orange leaves, reduced tillering. Spread by green leafhoppers, not by a sprayable fungus. Rogue early and manage hopp",
+        "hi": "धान — टुंगरो विषाणु\n\nStunted plants, yellow-orange leaves, reduced tillering. Spread by green leafhoppers, not by a sprayable fungus. Rogue early and manage hoppers only at KVK thr",
+        "te": "వరి — టుంగ్రో వైరస్\n\nStunted plants, yellow-orange leaves, reduced tillering. Spread by green leafhoppers, not by a sprayable fungus. Rogue early and manage hoppers only at KVK thr",
+        "pa": "ਝੋਨਾ — ਟੁੰਗਰੋ ਵਿਸ਼ਾਣੂ\n\nStunted plants, yellow-orange leaves, reduced tillering. Spread by green leafhoppers, not by a sprayable fungus. Rogue early and manage hoppers only at KVK t"
+      },
+      "match": true
+    }
+  ]
+}

@@ -1,0 +1,2540 @@
+{
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "pa"
+  ],
+  "disclaimer": {
+    "en": "This is an offline decision-support aid, not a government prescription. Pesticide choices and doses must follow CIBRC labels and the local KVK / State Agricultural University advisory. When unsure, escalate rather than spray.",
+    "hi": "यह ऑफलाइन निर्णय-सहायता है, सरकारी नुस्खा नहीं। कीटनाशी/फफूंदनाशी का चयन और मात्रा सीआईबीआरसी लेबल और स्थानीय केवीके / कृषि विश्वविद्यालय सलाह के अनुसार ही हों। संदेह हो तो छिड़काव से पहले विशेषज्ञ से पूछें।",
+    "te": "ఇది ఆఫ్‌లైన్ నిర్ణయ సహాయం, ప్రభుత్వ ప్రిస్క్రిప్షన్ కాదు. రసాయనాల ఎంపిక, మోతాదు CIBRC లేబుల్ మరియు స్థానిక KVK / వ్యవసాయ విశ్వవిద్యాలయ సలహా ప్రకారమే ఉండాలి. సందేహం ఉంటే స్ప్రే చేయకుండా నిపుణులను అడగండి.",
+    "pa": "ਇਹ ਆਫ਼ਲਾਈਨ ਫ਼ੈਸਲਾ-ਸਹਾਇਤਾ ਹੈ, ਸਰਕਾਰੀ ਨੁਸਖ਼ਾ ਨਹੀਂ। ਕੀਟਨਾਸ਼ਕ ਦੀ ਚੋਣ ਅਤੇ ਮਾਤਰਾ ਸੀਆਈਬੀਆਰਸੀ ਲੇਬਲ ਅਤੇ ਸਥਾਨਕ ਕੇਵੀਕੇ / ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਸਲਾਹ ਅਨੁਸਾਰ ਹੀ ਹੋਣ। ਸ਼ੱਕ ਹੋਵੇ ਤਾਂ ਛਿੜਕਾਅ ਤੋਂ ਪਹਿਲਾਂ ਮਾਹਿਰ ਤੋਂ ਪੁੱਛੋ।"
+  },
+  "escalate_kvk": {
+    "en": "ESCALATE: The model is uncertain, the top-2 classes are close, or symptoms look severe. Please show this photo to the nearest Krishi Vigyan Kendra (KVK) or state extension / cane officer before spraying. Do not guess a chemical now.",
+    "hi": "विशेषज्ञ से पूछें: मॉडल अनिश्चित है, ऊपर की दो संभावनाएँ करीब हैं, या लक्षण गंभीर लगते हैं। छिड़काव से पहले यह फोटो नजदीकी कृषि विज्ञान केंद्र (केवीके) या विस्तार / गन्ना अधिकारी को दिखाएँ।",
+    "te": "నిపుణులకు చూపండి: మోడల్‌కు సందేహం ఉంది, మొదటి రెండు అవకాశాలు దగ్గరగా ఉన్నాయి, లేదా లక్షణాలు తీవ్రంగా ఉన్నాయి. స్ప్రేకు ముందు ఈ ఫోటోను సమీప కృషి విజ్ఞాన కేంద్రం (KVK) లేదా చెరకు అధికారికి చూపండి.",
+    "pa": "ਮਾਹਿਰ ਨੂੰ ਵਿਖਾਓ: ਮਾਡਲ ਅਨਿਸ਼ਚਿਤ ਹੈ, ਉੱਪਰਲੀਆਂ ਦੋ ਸੰਭਾਵਨਾਵਾਂ ਨੇੜੇ ਹਨ, ਜਾਂ ਲੱਛਣ ਗੰਭੀਰ ਲੱਗਦੇ ਹਨ। ਛਿੜਕਾਅ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਫੋਟੋ ਨਜ਼ਦੀਕੀ ਕ੍ਰਿਸ਼ੀ ਵਿਗਿਆਨ ਕੇਂਦਰ (ਕੇਵੀਕੇ) ਜਾਂ ਗੰਨਾ ਅਫ਼ਸਰ ਨੂੰ ਵਿਖਾਓ।"
+  },
+  "severity_notes": {
+    "en": {
+      "Healthy": "Severity: healthy / negligible lesion area on this photo.",
+      "Mild": "Severity: mild. Watch the field for 3–5 days and act if it spreads.",
+      "Moderate": "Severity: moderate. Act this week — confirm diagnosis and follow the local advisory.",
+      "Severe": "Severity: severe lesion area. Prioritise confirmation and, if advised, timely approved control; isolate badly infected seed material."
+    },
+    "hi": {
+      "Healthy": "गंभीरता: इस फोटो में स्वस्थ / नगण्य दाग।",
+      "Mild": "गंभीरता: हल्की। 3–5 दिन खेत देखें, फैलने पर कार्रवाई करें।",
+      "Moderate": "गंभीरता: मध्यम। इस सप्ताह निदान पक्का कर स्थानीय सलाह मानें।",
+      "Severe": "गंभीरता: गंभीर। पुष्टि को प्राथमिकता दें; सलाह हो तो समय पर अनुमोदित नियंत्रण करें।"
+    },
+    "te": {
+      "Healthy": "తీవ్రత: ఈ ఫోటోలో ఆరోగ్యంగా / మచ్చ చాలా తక్కువ.",
+      "Mild": "తీవ్రత: తేలిక. 3–5 రోజులు పొలం చూసి వ్యాప్తి అయితే చర్య తీసుకోండి.",
+      "Moderate": "తీవ్రత: మధ్యస్థం. ఈ వారం నిర్ధారణ చేసి స్థానిక సలహా పాటించండి.",
+      "Severe": "తీవ్రత: తీవ్రం. నిర్ధారణకు ప్రాధాన్యం ఇవ్వండి; సలహా ఉంటే ఆమోదిత నియంత్రణ చేయండి."
+    },
+    "pa": {
+      "Healthy": "ਗੰਭੀਰਤਾ: ਇਸ ਫੋਟੋ ਵਿੱਚ ਸਿਹਤਮੰਦ / ਨਗਣਯ ਧੱਬਾ।",
+      "Mild": "ਗੰਭੀਰਤਾ: ਹਲਕੀ। 3–5 ਦਿਨ ਖੇਤ ਵੇਖੋ, ਫੈਲਣ ਤੇ ਕਾਰਵਾਈ ਕਰੋ।",
+      "Moderate": "ਗੰਭੀਰਤਾ: ਦਰਮਿਆਨੀ। ਇਸ ਹਫ਼ਤੇ ਪਛਾਣ ਪੱਕੀ ਕਰਕੇ ਸਥਾਨਕ ਸਲਾਹ ਮੰਨੋ।",
+      "Severe": "ਗੰਭੀਰਤਾ: ਗੰਭੀਰ। ਪੁਸ਼ਟੀ ਨੂੰ ਤਰਜੀਹ ਦਿਓ; ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਮਨਜ਼ੂਰ ਕੰਟਰੋਲ ਕਰੋ।"
+    }
+  },
+  "entries": {
+    "Wheat___Yellow_rust": {
+      "en": {
+        "name": "Wheat — yellow / stripe rust",
+        "what": "Bright yellow powdery stripes along leaf veins. Spreads fast in cool, moist January–March weather in north-west India and can cut grain filling.",
+        "action": "Scout every 3–4 days in cool weather. If pustules are active, ask KVK / PAU / CCSHAU the same day and use only a CIBRC-approved fungicide at the labelled dose. Do not guess a dose. Prefer resistant varieties next season.",
+        "prevention": "Grow zone-recommended resistant varieties. Avoid late-sown susceptible cultivars, remove volunteer wheat, and do not over-irrigate in foggy rust-prone spells.",
+        "regions": "Punjab, Haryana, Himachal foothills, Jammu, western UP."
+      },
+      "hi": {
+        "name": "गेहूँ — पीला / धारीदार रतुआ",
+        "what": "नसों के साथ चमकीली पीली पाउडरी धारियाँ। ठंडे नम मौसम (जनवरी–मार्च) में उत्तर-पश्चिम में तेजी से फैलता है।",
+        "action": "हर 3–4 दिन खेत देखें। सक्रिय पुस्ट्यूल हों तो उसी दिन केवीके / पीएयू से पूछें और केवल सीआईबीआरसी-अनुमोदित फफूंदनाशी लिखी मात्रा में डालें। मात्रा का अंदाज़ा न लगाएँ।",
+        "prevention": "प्रतिरोधी किस्में, देर से बुआई वाली संवेदनशील किस्मों से बचें, स्वयंसेवी गेहूँ हटाएँ।",
+        "regions": "पंजाब, हरियाणा, हिमाचल तलहटी, जम्मू, पश्चिमी यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — పసుపు / గీత తుప్పు",
+        "what": "ఆకు సిరల వెంబడి ప్రకాశవంతమైన పసుపు పొడి గీతలు. చల్లని తేమ వాతావరణంలో వేగంగా వ్యాపిస్తుంది.",
+        "action": "ప్రతి 3–4 రోజులకు పొలం చూడండి. పుస్ట్యూల్స్ ఉంటే అదే రోజు KVK సలహా తీసుకుని CIBRC ఆమోదిత శిలీంద్రనాశినిని లేబుల్ మోతాదులో మాత్రమే వాడండి.",
+        "prevention": "నిరోధక రకాలు పండించండి, ఆలస్య విత్తన సున్నిత రకాలు మరియు స్వచ్ఛంద గోధుమను నివారించండి.",
+        "regions": "పంజాబ్, హర్యానా, హిమాచల్ పాదప్రాంతం, జమ్మూ, పశ్చిమ యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਪੀਲਾ / ਧਾਰੀਦਾਰ ਰਤੂਆ",
+        "what": "ਨਾੜਾਂ ਨਾਲ ਚਮਕਦੀਆਂ ਪੀਲੀਆਂ ਪਾਊਡਰੀ ਧਾਰੀਆਂ। ਠੰਡੇ ਗਿੱਲੇ ਮੌਸਮ ਵਿੱਚ ਤੇਜ਼ੀ ਨਾਲ ਫੈਲਦਾ ਹੈ।",
+        "action": "ਹਰ 3–4 ਦਿਨ ਖੇਤ ਵੇਖੋ। ਸਰਗਰਮ ਪਸਟਿਊਲ ਹੋਣ ਤੇ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ / ਪੀਏਯੂ ਤੋਂ ਪੁੱਛੋ ਅਤੇ ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਫਫੂੰਦਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਰੋਧਕ ਕਿਸਮਾਂ, ਦੇਰ ਨਾਲ ਬੀਜੀਆਂ ਸੰਵੇਦਨਸ਼ੀਲ ਕਿਸਮਾਂ ਤੋਂ ਬਚੋ, ਵਲੰਟੀਅਰ ਕਣਕ ਹਟਾਓ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਹਿਮਾਚਲ ਤਲਹਟੀ, ਜੰਮੂ, ਪੱਛਮੀ ਯੂਪੀ।"
+      }
+    },
+    "Wheat___Brown_rust": {
+      "en": {
+        "name": "Wheat — brown / leaf rust",
+        "what": "Scattered brown-orange pustules on the leaf, more common as it warms in February–April. Dries leaves early if severe.",
+        "action": "Confirm it is leaf rust (scattered), not yellow rust (stripes) or stem rust (stems). Follow the PAU / KVK bulletin. Use a CIBRC-approved fungicide only if the threshold is crossed, at the labelled dose. Keep nitrogen balanced.",
+        "prevention": "Moderately resistant varieties, destroy volunteers, scout from late tillering to grain fill.",
+        "regions": "Punjab, Haryana, western UP, Rajasthan, MP, irrigated Maharashtra wheat."
+      },
+      "hi": {
+        "name": "गेहूँ — भूरा / पत्ती रतुआ",
+        "what": "बिखरे भूरे-नारंगी पुस्ट्यूल। फरवरी–अप्रैल में अधिक।",
+        "action": "पत्ती रतुआ पक्का करें, पीला या तना रतुआ नहीं। केवीके बुलेटिन की सीमा पर ही अनुमोदित फफूंदनाशी लिखी मात्रा में डालें।",
+        "prevention": "प्रतिरोधी किस्में, स्वयंसेवी पौधे हटाएँ, निगरानी रखें।",
+        "regions": "पंजाब, हरियाणा, पश्चिमी यूपी, राजस्थान, मध्य प्रदेश।"
+      },
+      "te": {
+        "name": "గోధుమ — గోధుమరంగు / ఆకు తుప్పు",
+        "what": "చెల్లాచెదురు గోధుమ-నారింజ పుస్ట్యూల్స్. ఫిబ్రవరి–ఏప్రిల్‌లో ఎక్కువ.",
+        "action": "ఆకు తుప్పా అని నిర్ధారించండి. KVK హద్దు దాటితేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "నిరోధక రకాలు, స్వచ్ఛంద మొక్కలను తొలగించండి.",
+        "regions": "పంజాబ్, హర్యానా, పశ్చిమ యూపీ, రాజస్థాన్, మధ్యప్రదేశ్."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਭੂਰਾ / ਪੱਤਾ ਰਤੂਆ",
+        "what": "ਖਿੰਡੇ ਭੂਰੇ-ਸੰਤਰੀ ਪਸਟਿਊਲ। ਫਰਵਰੀ–ਅਪ੍ਰੈਲ ਵਿੱਚ ਵੱਧ।",
+        "action": "ਪੱਤਾ ਰਤੂਆ ਪੱਕਾ ਕਰੋ। ਕੇਵੀਕੇ ਹੱਦ ਤੇ ਹੀ ਮਨਜ਼ੂਰ ਫਫੂੰਦਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਰੋਧਕ ਕਿਸਮਾਂ, ਵਲੰਟੀਅਰ ਪੌਦੇ ਹਟਾਓ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਪੱਛਮੀ ਯੂਪੀ।"
+      }
+    },
+    "Wheat___Fusarium_head_blight": {
+      "en": {
+        "name": "Wheat — Fusarium head blight (scab) — mycotoxin risk",
+        "what": "Spikelets bleach early; grain may be shrivelled and can carry DON mycotoxins unsafe in food and feed. This is a food-safety issue, not only yield.",
+        "action": "Do not mix badly scabby ears into food grain or seed. Harvest separately if you can, dry well, and ask a KVK / grain lab before food or feed use. Home washing does not remove mycotoxins. After the ear is already bleached, a spray rarely helps.",
+        "prevention": "Rotate away from continuous maize-wheat where scab is chronic. Avoid late irrigation at flowering in humid spells. Use clean seed.",
+        "regions": "Humid north-west and foothill wheat; UP and central India when rain hits flowering."
+      },
+      "hi": {
+        "name": "गेहूँ — फ्यूजेरियम शीर्ष झुलसा (स्कैब) — माइकोटॉक्सिन खतरा",
+        "what": "बाली के दाने समय से पहले सफेद/सूखे; दाने में खाद्य-असुरक्षित विष हो सकता है।",
+        "action": "गंभीर बालियों को खाने या बीज में न मिलाएँ। अलग काटें, सुखाएँ, उपयोग से पहले केवीके/प्रयोगशाला से पूछें। घर धोने से विष नहीं निकलता।",
+        "prevention": "जहाँ रोग हो, मक्का-गेहूँ चक्र बदलें। फूल आने के नम दिनों में देर की सिंचाई से बचें।",
+        "regions": "नम उत्तर-पश्चिम, तलहटी, और फूलते समय बारिश वाले क्षेत्र।"
+      },
+      "te": {
+        "name": "గోధుమ — ఫ్యూజేరియం తల కొట్టు — మైకోటాక్సిన్ ప్రమాదం",
+        "what": "కంకి భాగాలు ముందుగానే తెల్లబడతాయి. ధాన్యంలో ఆహారానికి అసురక్షిత విషాలు ఉండవచ్చు.",
+        "action": "తీవ్రమైన కంకులను తిండి/విత్తనంలో కలపవద్దు. వేరుగా కోసి ఎండబెట్టి, వాడేముందు KVKని అడగండి. ఇంట్లో కడిగితే విషం పోదు.",
+        "prevention": "ఎడతెగకుండా ఉన్నచోట మొక్కజొన్న-గోధుమ చక్రం మార్చండి. పుష్పించే తేమ రోజుల్లో ఆలస్య నీరు నివారించండి.",
+        "regions": "తేమగా ఉండే వాయువ్య, కొండపాదపు ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਫਿਊਜ਼ੇਰਿਯਮ ਸਿਰ ਝੁਲਸ — ਮਾਈਕੋਟੌਕਸਿਨ ਖ਼ਤਰਾ",
+        "what": "ਸਿੱਟੇ ਦੇ ਦਾਣੇ ਵਕਤ ਤੋਂ ਪਹਿਲਾਂ ਚਿੱਟੇ/ਸੁੱਕੇ; ਖੁਰਾਕ ਲਈ ਅਸੁਰੱਖਿਤ ਵਿਸ਼ ਹੋ ਸਕਦਾ ਹੈ।",
+        "action": "ਗੰਭੀਰ ਸਿੱਟਿਆਂ ਨੂੰ ਖਾਣ ਜਾਂ ਬੀਜ ਵਿੱਚ ਨਾ ਮਿਲਾਓ। ਵੱਖਰੀ ਕਟਾਈ, ਸੁਕਾਓ, ਵਰਤੋਂ ਤੋਂ ਪਹਿਲਾਂ ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ। ਘਰ ਧੋਣ ਨਾਲ ਜਹਿਰ ਨਹੀਂ ਨਿਕਲਦੀ।",
+        "prevention": "ਰੋਗ ਵਾਲੇ ਖੇਤ ਵਿੱਚ ਮੱਕੀ-ਕਣਕ ਚੱਕਰ ਬਦਲੋ। ਫੁੱਲ ਆਉਣ ਵੇਲੇ ਗਿੱਲੀ ਸਿੰਚਾਈ ਤੋਂ ਬਚੋ।",
+        "regions": "ਗਿੱਲੇ ਉੱਤਰ-ਪੱਛਮੀ ਅਤੇ ਤਲਹਟੀ ਇਲਾਕੇ।"
+      }
+    },
+    "Wheat___Powdery_mildew": {
+      "en": {
+        "name": "Wheat — powdery mildew",
+        "what": "White-grey floury patches on leaves and sheaths in dense, humid irrigated canopies.",
+        "action": "Confirm in the field (stem rust, blast or widespread head disease: contact KVK the same day). Use only a CIBRC-approved product if a spray is advised, at the labelled dose. This app will not invent a chemical or a dose.",
+        "prevention": "Recommended varieties, clean seed, balanced fertility, residue and volunteer management, weekly scouting in the Punjab–Haryana–UP belt.",
+        "regions": "North-west and Gangetic wheat (Punjab, Haryana, UP); also irrigated wheat in central India."
+      },
+      "hi": {
+        "name": "गेहूँ — चूर्णिल आसिता",
+        "what": "White-grey floury patches on leaves and sheaths in dense, humid irrigated canopies.",
+        "action": "खेत में पुष्टि करें। तना रतुआ, ब्लास्ट या फैली बाली बीमारी हो तो उसी दिन केवीके से संपर्क करें। सलाह हो तो ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, स्वच्छ बीज, संतुलित खाद, साप्ताहिक निगरानी।",
+        "regions": "पंजाब, हरियाणा, यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — బూజు తెగులు",
+        "what": "White-grey floury patches on leaves and sheaths in dense, humid irrigated canopies.",
+        "action": "పొలంలో నిర్ధారించండి. కాండం తుప్పు, బ్లాస్ట్ లేదా విస్తృత కంకి వ్యాధి అయితే అదే రోజు KVKని సంప్రదించండి. సలహా వస్తేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, శుభ్రమైన విత్తనం, సమతుల్య ఎరువులు, వారం వారం పరిశీలన.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਚੂਰਨੀਲ ਫਫੂੰਦੀ",
+        "what": "White-grey floury patches on leaves and sheaths in dense, humid irrigated canopies.",
+        "action": "ਖੇਤ ਵਿੱਚ ਪੁਸ਼ਟੀ ਕਰੋ। ਤਣਾ ਰਤੂਆ, ਬਲਾਸਟ ਜਾਂ ਫੈਲੀ ਸਿੱਟਾ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ, ਹਫ਼ਤਾਵਾਰੀ ਨਿਗਰਾਨੀ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ।"
+      }
+    },
+    "Wheat___Leaf_blight": {
+      "en": {
+        "name": "Wheat — leaf blight",
+        "what": "Irregular brown lesions that enlarge and dry the blade after humid spells or unseasonal rain.",
+        "action": "Confirm in the field (stem rust, blast or widespread head disease: contact KVK the same day). Use only a CIBRC-approved product if a spray is advised, at the labelled dose. This app will not invent a chemical or a dose.",
+        "prevention": "Recommended varieties, clean seed, balanced fertility, residue and volunteer management, weekly scouting in the Punjab–Haryana–UP belt.",
+        "regions": "North-west and Gangetic wheat (Punjab, Haryana, UP); also irrigated wheat in central India."
+      },
+      "hi": {
+        "name": "गेहूँ — पत्ती झुलसा",
+        "what": "Irregular brown lesions that enlarge and dry the blade after humid spells or unseasonal rain.",
+        "action": "खेत में पुष्टि करें। तना रतुआ, ब्लास्ट या फैली बाली बीमारी हो तो उसी दिन केवीके से संपर्क करें। सलाह हो तो ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, स्वच्छ बीज, संतुलित खाद, साप्ताहिक निगरानी।",
+        "regions": "पंजाब, हरियाणा, यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — ఆకు కొట్టు",
+        "what": "Irregular brown lesions that enlarge and dry the blade after humid spells or unseasonal rain.",
+        "action": "పొలంలో నిర్ధారించండి. కాండం తుప్పు, బ్లాస్ట్ లేదా విస్తృత కంకి వ్యాధి అయితే అదే రోజు KVKని సంప్రదించండి. సలహా వస్తేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, శుభ్రమైన విత్తనం, సమతుల్య ఎరువులు, వారం వారం పరిశీలన.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਪੱਤਾ ਝੁਲਸ",
+        "what": "Irregular brown lesions that enlarge and dry the blade after humid spells or unseasonal rain.",
+        "action": "ਖੇਤ ਵਿੱਚ ਪੁਸ਼ਟੀ ਕਰੋ। ਤਣਾ ਰਤੂਆ, ਬਲਾਸਟ ਜਾਂ ਫੈਲੀ ਸਿੱਟਾ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ, ਹਫ਼ਤਾਵਾਰੀ ਨਿਗਰਾਨੀ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ।"
+      }
+    },
+    "Wheat___Septoria": {
+      "en": {
+        "name": "Wheat — Septoria leaf blotch",
+        "what": "Brown lesions with dark specks (pycnidia) on leaves, often starting from lower leaves in wet weather.",
+        "action": "Confirm in the field (stem rust, blast or widespread head disease: contact KVK the same day). Use only a CIBRC-approved product if a spray is advised, at the labelled dose. This app will not invent a chemical or a dose.",
+        "prevention": "Recommended varieties, clean seed, balanced fertility, residue and volunteer management, weekly scouting in the Punjab–Haryana–UP belt.",
+        "regions": "North-west and Gangetic wheat (Punjab, Haryana, UP); also irrigated wheat in central India."
+      },
+      "hi": {
+        "name": "गेहूँ — सेप्टोरिया",
+        "what": "Brown lesions with dark specks (pycnidia) on leaves, often starting from lower leaves in wet weather.",
+        "action": "खेत में पुष्टि करें। तना रतुआ, ब्लास्ट या फैली बाली बीमारी हो तो उसी दिन केवीके से संपर्क करें। सलाह हो तो ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, स्वच्छ बीज, संतुलित खाद, साप्ताहिक निगरानी।",
+        "regions": "पंजाब, हरियाणा, यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — సెప్టోరియా",
+        "what": "Brown lesions with dark specks (pycnidia) on leaves, often starting from lower leaves in wet weather.",
+        "action": "పొలంలో నిర్ధారించండి. కాండం తుప్పు, బ్లాస్ట్ లేదా విస్తృత కంకి వ్యాధి అయితే అదే రోజు KVKని సంప్రదించండి. సలహా వస్తేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, శుభ్రమైన విత్తనం, సమతుల్య ఎరువులు, వారం వారం పరిశీలన.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਸੈਪਟੋਰੀਆ",
+        "what": "Brown lesions with dark specks (pycnidia) on leaves, often starting from lower leaves in wet weather.",
+        "action": "ਖੇਤ ਵਿੱਚ ਪੁਸ਼ਟੀ ਕਰੋ। ਤਣਾ ਰਤੂਆ, ਬਲਾਸਟ ਜਾਂ ਫੈਲੀ ਸਿੱਟਾ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ, ਹਫ਼ਤਾਵਾਰੀ ਨਿਗਰਾਨੀ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ।"
+      }
+    },
+    "Wheat___Glume_blotch": {
+      "en": {
+        "name": "Wheat — glume blotch",
+        "what": "Brown to purple blotches on glumes and the ear; can move from leaf blotch into the head in wet seasons.",
+        "action": "Confirm in the field (stem rust, blast or widespread head disease: contact KVK the same day). Use only a CIBRC-approved product if a spray is advised, at the labelled dose. This app will not invent a chemical or a dose.",
+        "prevention": "Recommended varieties, clean seed, balanced fertility, residue and volunteer management, weekly scouting in the Punjab–Haryana–UP belt.",
+        "regions": "North-west and Gangetic wheat (Punjab, Haryana, UP); also irrigated wheat in central India."
+      },
+      "hi": {
+        "name": "गेहूँ — ग्लूम ब्लॉच",
+        "what": "Brown to purple blotches on glumes and the ear; can move from leaf blotch into the head in wet seasons.",
+        "action": "खेत में पुष्टि करें। तना रतुआ, ब्लास्ट या फैली बाली बीमारी हो तो उसी दिन केवीके से संपर्क करें। सलाह हो तो ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, स्वच्छ बीज, संतुलित खाद, साप्ताहिक निगरानी।",
+        "regions": "पंजाब, हरियाणा, यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — గ్లూమ్ బ్లాచ్",
+        "what": "Brown to purple blotches on glumes and the ear; can move from leaf blotch into the head in wet seasons.",
+        "action": "పొలంలో నిర్ధారించండి. కాండం తుప్పు, బ్లాస్ట్ లేదా విస్తృత కంకి వ్యాధి అయితే అదే రోజు KVKని సంప్రదించండి. సలహా వస్తేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, శుభ్రమైన విత్తనం, సమతుల్య ఎరువులు, వారం వారం పరిశీలన.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਗਲੂਮ ਬਲਾਚ",
+        "what": "Brown to purple blotches on glumes and the ear; can move from leaf blotch into the head in wet seasons.",
+        "action": "ਖੇਤ ਵਿੱਚ ਪੁਸ਼ਟੀ ਕਰੋ। ਤਣਾ ਰਤੂਆ, ਬਲਾਸਟ ਜਾਂ ਫੈਲੀ ਸਿੱਟਾ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ, ਹਫ਼ਤਾਵਾਰੀ ਨਿਗਰਾਨੀ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ।"
+      }
+    },
+    "Wheat___Tan_spot": {
+      "en": {
+        "name": "Wheat — tan spot",
+        "what": "Tan lens-shaped spots with a yellow halo, linked to wheat residue and wet periods.",
+        "action": "Confirm in the field (stem rust, blast or widespread head disease: contact KVK the same day). Use only a CIBRC-approved product if a spray is advised, at the labelled dose. This app will not invent a chemical or a dose.",
+        "prevention": "Recommended varieties, clean seed, balanced fertility, residue and volunteer management, weekly scouting in the Punjab–Haryana–UP belt.",
+        "regions": "North-west and Gangetic wheat (Punjab, Haryana, UP); also irrigated wheat in central India."
+      },
+      "hi": {
+        "name": "गेहूँ — टैन स्पॉट",
+        "what": "Tan lens-shaped spots with a yellow halo, linked to wheat residue and wet periods.",
+        "action": "खेत में पुष्टि करें। तना रतुआ, ब्लास्ट या फैली बाली बीमारी हो तो उसी दिन केवीके से संपर्क करें। सलाह हो तो ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, स्वच्छ बीज, संतुलित खाद, साप्ताहिक निगरानी।",
+        "regions": "पंजाब, हरियाणा, यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — టాన్ స్పాట్",
+        "what": "Tan lens-shaped spots with a yellow halo, linked to wheat residue and wet periods.",
+        "action": "పొలంలో నిర్ధారించండి. కాండం తుప్పు, బ్లాస్ట్ లేదా విస్తృత కంకి వ్యాధి అయితే అదే రోజు KVKని సంప్రదించండి. సలహా వస్తేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, శుభ్రమైన విత్తనం, సమతుల్య ఎరువులు, వారం వారం పరిశీలన.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਟੈਨ ਸਪਾਟ",
+        "what": "Tan lens-shaped spots with a yellow halo, linked to wheat residue and wet periods.",
+        "action": "ਖੇਤ ਵਿੱਚ ਪੁਸ਼ਟੀ ਕਰੋ। ਤਣਾ ਰਤੂਆ, ਬਲਾਸਟ ਜਾਂ ਫੈਲੀ ਸਿੱਟਾ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ, ਹਫ਼ਤਾਵਾਰੀ ਨਿਗਰਾਨੀ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ।"
+      }
+    },
+    "Wheat___Stem_rust": {
+      "en": {
+        "name": "Wheat — stem rust — report immediately",
+        "what": "Red-brown pustules on stems and leaf sheaths. Report suspected cases to KVK / state rust survey the same day.",
+        "action": "Confirm in the field (stem rust, blast or widespread head disease: contact KVK the same day). Use only a CIBRC-approved product if a spray is advised, at the labelled dose. This app will not invent a chemical or a dose.",
+        "prevention": "Recommended varieties, clean seed, balanced fertility, residue and volunteer management, weekly scouting in the Punjab–Haryana–UP belt.",
+        "regions": "North-west and Gangetic wheat (Punjab, Haryana, UP); also irrigated wheat in central India."
+      },
+      "hi": {
+        "name": "गेहूँ — तना रतुआ — तुरंत सूचना दें",
+        "what": "Red-brown pustules on stems and leaf sheaths. Report suspected cases to KVK / state rust survey the same day.",
+        "action": "खेत में पुष्टि करें। तना रतुआ, ब्लास्ट या फैली बाली बीमारी हो तो उसी दिन केवीके से संपर्क करें। सलाह हो तो ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, स्वच्छ बीज, संतुलित खाद, साप्ताहिक निगरानी।",
+        "regions": "पंजाब, हरियाणा, यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — కాండం తుప్పు — వెంటనే నివేదించండి",
+        "what": "Red-brown pustules on stems and leaf sheaths. Report suspected cases to KVK / state rust survey the same day.",
+        "action": "పొలంలో నిర్ధారించండి. కాండం తుప్పు, బ్లాస్ట్ లేదా విస్తృత కంకి వ్యాధి అయితే అదే రోజు KVKని సంప్రదించండి. సలహా వస్తేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, శుభ్రమైన విత్తనం, సమతుల్య ఎరువులు, వారం వారం పరిశీలన.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਤਣਾ ਰਤੂਆ — ਤੁਰੰਤ ਸੂਚਨਾ ਦਿਓ",
+        "what": "Red-brown pustules on stems and leaf sheaths. Report suspected cases to KVK / state rust survey the same day.",
+        "action": "ਖੇਤ ਵਿੱਚ ਪੁਸ਼ਟੀ ਕਰੋ। ਤਣਾ ਰਤੂਆ, ਬਲਾਸਟ ਜਾਂ ਫੈਲੀ ਸਿੱਟਾ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ, ਹਫ਼ਤਾਵਾਰੀ ਨਿਗਰਾਨੀ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ।"
+      }
+    },
+    "Wheat___Smut": {
+      "en": {
+        "name": "Wheat — smut / loose smut",
+        "what": "At heading the ear may be replaced by black spores. Seed-borne; the next crop is protected by certified, treated seed — spraying a smutted ear does not save it.",
+        "action": "Confirm in the field (stem rust, blast or widespread head disease: contact KVK the same day). Use only a CIBRC-approved product if a spray is advised, at the labelled dose. This app will not invent a chemical or a dose.",
+        "prevention": "Recommended varieties, clean seed, balanced fertility, residue and volunteer management, weekly scouting in the Punjab–Haryana–UP belt.",
+        "regions": "North-west and Gangetic wheat (Punjab, Haryana, UP); also irrigated wheat in central India."
+      },
+      "hi": {
+        "name": "गेहूँ — कंडुआ / स्मट",
+        "what": "At heading the ear may be replaced by black spores. Seed-borne; the next crop is protected by certified, treated seed — spraying a smutted ear does not save it.",
+        "action": "खेत में पुष्टि करें। तना रतुआ, ब्लास्ट या फैली बाली बीमारी हो तो उसी दिन केवीके से संपर्क करें। सलाह हो तो ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, स्वच्छ बीज, संतुलित खाद, साप्ताहिक निगरानी।",
+        "regions": "पंजाब, हरियाणा, यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — చీకటి తెగులు / స్మట్",
+        "what": "At heading the ear may be replaced by black spores. Seed-borne; the next crop is protected by certified, treated seed — spraying a smutted ear does not save it.",
+        "action": "పొలంలో నిర్ధారించండి. కాండం తుప్పు, బ్లాస్ట్ లేదా విస్తృత కంకి వ్యాధి అయితే అదే రోజు KVKని సంప్రదించండి. సలహా వస్తేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, శుభ్రమైన విత్తనం, సమతుల్య ఎరువులు, వారం వారం పరిశీలన.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਕੰਡੂਆ / ਸਮੱਟ",
+        "what": "At heading the ear may be replaced by black spores. Seed-borne; the next crop is protected by certified, treated seed — spraying a smutted ear does not save it.",
+        "action": "ਖੇਤ ਵਿੱਚ ਪੁਸ਼ਟੀ ਕਰੋ। ਤਣਾ ਰਤੂਆ, ਬਲਾਸਟ ਜਾਂ ਫੈਲੀ ਸਿੱਟਾ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ, ਹਫ਼ਤਾਵਾਰੀ ਨਿਗਰਾਨੀ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ।"
+      }
+    },
+    "Wheat___Blast": {
+      "en": {
+        "name": "Wheat — blast (escalate)",
+        "what": "Bleached heads or eye-shaped leaf lesions. Wheat blast is a serious emerging threat in some regions — contact KVK / a state pathologist immediately.",
+        "action": "Confirm in the field (stem rust, blast or widespread head disease: contact KVK the same day). Use only a CIBRC-approved product if a spray is advised, at the labelled dose. This app will not invent a chemical or a dose.",
+        "prevention": "Recommended varieties, clean seed, balanced fertility, residue and volunteer management, weekly scouting in the Punjab–Haryana–UP belt.",
+        "regions": "North-west and Gangetic wheat (Punjab, Haryana, UP); also irrigated wheat in central India."
+      },
+      "hi": {
+        "name": "गेहूँ — ब्लास्ट (विशेषज्ञ से पूछें)",
+        "what": "Bleached heads or eye-shaped leaf lesions. Wheat blast is a serious emerging threat in some regions — contact KVK / a state pathologist immediately.",
+        "action": "खेत में पुष्टि करें। तना रतुआ, ब्लास्ट या फैली बाली बीमारी हो तो उसी दिन केवीके से संपर्क करें। सलाह हो तो ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, स्वच्छ बीज, संतुलित खाद, साप्ताहिक निगरानी।",
+        "regions": "पंजाब, हरियाणा, यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — బ్లాస్ట్ (నిపుణులను అడగండి)",
+        "what": "Bleached heads or eye-shaped leaf lesions. Wheat blast is a serious emerging threat in some regions — contact KVK / a state pathologist immediately.",
+        "action": "పొలంలో నిర్ధారించండి. కాండం తుప్పు, బ్లాస్ట్ లేదా విస్తృత కంకి వ్యాధి అయితే అదే రోజు KVKని సంప్రదించండి. సలహా వస్తేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, శుభ్రమైన విత్తనం, సమతుల్య ఎరువులు, వారం వారం పరిశీలన.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਬਲਾਸਟ (ਮਾਹਿਰ ਤੋਂ ਪੁੱਛੋ)",
+        "what": "Bleached heads or eye-shaped leaf lesions. Wheat blast is a serious emerging threat in some regions — contact KVK / a state pathologist immediately.",
+        "action": "ਖੇਤ ਵਿੱਚ ਪੁਸ਼ਟੀ ਕਰੋ। ਤਣਾ ਰਤੂਆ, ਬਲਾਸਟ ਜਾਂ ਫੈਲੀ ਸਿੱਟਾ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ, ਹਫ਼ਤਾਵਾਰੀ ਨਿਗਰਾਨੀ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ।"
+      }
+    },
+    "Wheat___Aphid_damage": {
+      "en": {
+        "name": "Wheat — aphid damage",
+        "what": "Clusters of aphids, sticky honeydew and yellowing. Natural enemies often help; spray only if the KVK threshold is crossed, and avoid insecticides that kill beneficials at flowering.",
+        "action": "Confirm in the field (stem rust, blast or widespread head disease: contact KVK the same day). Use only a CIBRC-approved product if a spray is advised, at the labelled dose. This app will not invent a chemical or a dose.",
+        "prevention": "Recommended varieties, clean seed, balanced fertility, residue and volunteer management, weekly scouting in the Punjab–Haryana–UP belt.",
+        "regions": "North-west and Gangetic wheat (Punjab, Haryana, UP); also irrigated wheat in central India."
+      },
+      "hi": {
+        "name": "गेहूँ — माहू नुकसान",
+        "what": "Clusters of aphids, sticky honeydew and yellowing. Natural enemies often help; spray only if the KVK threshold is crossed, and avoid insecticides that kill beneficials at flowering.",
+        "action": "खेत में पुष्टि करें। तना रतुआ, ब्लास्ट या फैली बाली बीमारी हो तो उसी दिन केवीके से संपर्क करें। सलाह हो तो ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, स्वच्छ बीज, संतुलित खाद, साप्ताहिक निगरानी।",
+        "regions": "पंजाब, हरियाणा, यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — అఫిడ్ నష్టం",
+        "what": "Clusters of aphids, sticky honeydew and yellowing. Natural enemies often help; spray only if the KVK threshold is crossed, and avoid insecticides that kill beneficials at flowering.",
+        "action": "పొలంలో నిర్ధారించండి. కాండం తుప్పు, బ్లాస్ట్ లేదా విస్తృత కంకి వ్యాధి అయితే అదే రోజు KVKని సంప్రదించండి. సలహా వస్తేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, శుభ్రమైన విత్తనం, సమతుల్య ఎరువులు, వారం వారం పరిశీలన.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਮਾਹੂ ਨੁਕਸਾਨ",
+        "what": "Clusters of aphids, sticky honeydew and yellowing. Natural enemies often help; spray only if the KVK threshold is crossed, and avoid insecticides that kill beneficials at flowering.",
+        "action": "ਖੇਤ ਵਿੱਚ ਪੁਸ਼ਟੀ ਕਰੋ। ਤਣਾ ਰਤੂਆ, ਬਲਾਸਟ ਜਾਂ ਫੈਲੀ ਸਿੱਟਾ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ, ਹਫ਼ਤਾਵਾਰੀ ਨਿਗਰਾਨੀ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ।"
+      }
+    },
+    "Wheat___healthy": {
+      "en": {
+        "name": "Wheat — no disease detected (healthy)",
+        "what": "Leaves and ears look healthy in this photo. Continue routine scouting, especially for yellow rust in cool weeks and aphids around heading.",
+        "action": "Confirm in the field (stem rust, blast or widespread head disease: contact KVK the same day). Use only a CIBRC-approved product if a spray is advised, at the labelled dose. This app will not invent a chemical or a dose.",
+        "prevention": "Recommended varieties, clean seed, balanced fertility, residue and volunteer management, weekly scouting in the Punjab–Haryana–UP belt.",
+        "regions": "North-west and Gangetic wheat (Punjab, Haryana, UP); also irrigated wheat in central India."
+      },
+      "hi": {
+        "name": "गेहूँ — स्वस्थ",
+        "what": "Leaves and ears look healthy in this photo. Continue routine scouting, especially for yellow rust in cool weeks and aphids around heading.",
+        "action": "खेत में पुष्टि करें। तना रतुआ, ब्लास्ट या फैली बाली बीमारी हो तो उसी दिन केवीके से संपर्क करें। सलाह हो तो ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, स्वच्छ बीज, संतुलित खाद, साप्ताहिक निगरानी।",
+        "regions": "पंजाब, हरियाणा, यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — ఆరోగ్యంగా",
+        "what": "Leaves and ears look healthy in this photo. Continue routine scouting, especially for yellow rust in cool weeks and aphids around heading.",
+        "action": "పొలంలో నిర్ధారించండి. కాండం తుప్పు, బ్లాస్ట్ లేదా విస్తృత కంకి వ్యాధి అయితే అదే రోజు KVKని సంప్రదించండి. సలహా వస్తేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, శుభ్రమైన విత్తనం, సమతుల్య ఎరువులు, వారం వారం పరిశీలన.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਸਿਹਤਮੰਦ",
+        "what": "Leaves and ears look healthy in this photo. Continue routine scouting, especially for yellow rust in cool weeks and aphids around heading.",
+        "action": "ਖੇਤ ਵਿੱਚ ਪੁਸ਼ਟੀ ਕਰੋ। ਤਣਾ ਰਤੂਆ, ਬਲਾਸਟ ਜਾਂ ਫੈਲੀ ਸਿੱਟਾ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ, ਹਫ਼ਤਾਵਾਰੀ ਨਿਗਰਾਨੀ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ।"
+      }
+    },
+    "Rice___Bacterial_blight": {
+      "en": {
+        "name": "Rice — bacterial leaf blight",
+        "what": "Yellow-white to grey lesions from the leaf tip or margin with a wavy edge. Spreads with rain splash, irrigation water and injured leaves. This is a bacterium.",
+        "action": "A fungicide will not ‘cure’ bacterial blight. Reduce excess nitrogen, and do not let water from a badly infected plot flow into a healthy one. Rogue badly infected hills in seed plots. Use a CIBRC-listed antibacterial only if your KVK advisory includes it. Next season: certified seed of a recommended resistant variety.",
+        "prevention": "Resistant varieties for your zone (confirm the current AP / Telangana / Punjab–Haryana list), balanced nitrogen, clean seed, no field work on wet leaves.",
+        "regions": "Andhra Pradesh, Telangana, Odisha, Tamil Nadu, Punjab, Haryana."
+      },
+      "hi": {
+        "name": "धान — जीवाणु पत्ती झुलसा",
+        "what": "नोक या किनारे से लहरदार पीले-सफेद/स्लेटी धब्बे। यह जीवाणु रोग है।",
+        "action": "साधारण फफूंदनाशी से इलाज की उम्मीद न करें। अधिक नाइट्रोजन कम करें, संक्रमित पानी स्वस्थ खेत में न जाए। केवीके यदि कोई अनुमोदित विकल्प सुझाए तभी उपयोग करें। अगली फसल में प्रतिरोधी प्रमाणित बीज लें।",
+        "prevention": "क्षेत्र की प्रतिरोधी किस्में, संतुलित नाइट्रोजन, स्वच्छ बीज।",
+        "regions": "आंध्र प्रदेश, तेलंगाना, ओडिशा, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "వరి — బాక్టీరియల్ ఆకు కాలుబారు",
+        "what": "ఆకు కొన/అంచు నుంచి అలల అంచుతో పసుపు-తెలుపు మచ్చలు. ఇది బాక్టీరియా వ్యాధి.",
+        "action": "సాధారణ శిలీంద్రనాశినితో నయం కాదు. అధిక నత్రజని తగ్గించండి, సోకిన నీరు ఆరోగ్య పొలంలోకి వెళ్లనివ్వవద్దు. KVK సిఫారసు చేస్తేనే CIBRC ఎంపిక వాడండి. వచ్చే సీజన్‌లో నిరోధక ధృవీకృత విత్తనం వాడండి.",
+        "prevention": "సిఫారసు నిరోధక రకాలు, సమతుల్య నత్రజని, శుభ్రమైన విత్తనం.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, ఒడిశా, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "ਝੋਨਾ — ਜੀਵਾਣੂ ਪੱਤਾ ਝੁਲਸ",
+        "what": "ਨੋਕ ਜਾਂ ਕਿਨਾਰੇ ਤੋਂ ਲਹਿਰਦਾਰ ਪੀਲੇ-ਚਿੱਟੇ ਧੱਬੇ। ਇਹ ਜੀਵਾਣੂ ਰੋਗ ਹੈ।",
+        "action": "ਸਾਧਾਰਨ ਫਫੂੰਦਨਾਸ਼ਕ ਨਾਲ ਇਲਾਜ ਦੀ ਉਮੀਦ ਨਾ ਰੱਖੋ। ਵਾਧੂ ਨਾਈਟ੍ਰੋਜਨ ਘਟਾਓ, ਰੋਗੀ ਪਾਣੀ ਸਿਹਤਮੰਦ ਖੇਤ ਵਿੱਚ ਨਾ ਜਾਣ ਦਿਓ। ਕੇਵੀਕੇ ਸਲਾਹ ਤੇ ਹੀ ਮਨਜ਼ੂਰ ਵਿਕਲਪ ਵਰਤੋ। ਅਗਲੀ ਫਸਲ ਲਈ ਰੋਧਕ ਪ੍ਰਮਾਣਿਤ ਬੀਜ ਲਓ।",
+        "prevention": "ਰੋਧਕ ਕਿਸਮਾਂ, ਸੰਤੁਲਿਤ ਨਾਈਟ੍ਰੋਜਨ, ਸਾਫ਼ ਬੀਜ।",
+        "regions": "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼, ਤੇਲੰਗਾਨਾ, ਓਡੀਸ਼ਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Rice___Blast": {
+      "en": {
+        "name": "Rice — blast (leaf / neck)",
+        "what": "Diamond or eye-shaped grey spots with a brown border; neck blast leaves white, unfilled grain. Favoured by cloudy humid weather, high nitrogen and dense planting.",
+        "action": "If leaf blast is rising before panicle initiation, or neck blast is starting, contact KVK the same day. Use only a CIBRC-approved blast fungicide at the labelled dose and timing if advised. Do not increase nitrogen now.",
+        "prevention": "Recommended blast-resistant varieties for AP / Telangana / Punjab this year, balanced N, treated certified seed.",
+        "regions": "Andhra Pradesh, Telangana, Odisha, Chhattisgarh, Tamil Nadu, Punjab, Haryana. Neck blast is especially costly."
+      },
+      "hi": {
+        "name": "धान — ब्लास्ट / झुलसा",
+        "what": "हीरे या आँख के आकार के स्लेटी धब्बे; गर्दन पर ब्लास्ट से दाना खाली रह सकता है।",
+        "action": "पत्तियों पर बढ़ रहा हो या गर्दन पर शुरू हो तो उसी दिन केवीके से संपर्क करें। सलाह हो तो केवल अनुमोदित ब्लास्ट फफूंदनाशी लिखी मात्रा और समय पर डालें। नाइट्रोजन न बढ़ाएँ।",
+        "prevention": "इस वर्ष की प्रतिरोधी किस्में, संतुलित नाइट्रोजन, प्रमाणित बीज।",
+        "regions": "आंध्र, तेलंगाना, ओडिशा, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "వరి — బ్లాస్ట్",
+        "what": "గోధుమ అంచుతో బూడిద వజ్ర/కన్ను మచ్చలు; మెడ బ్లాస్ట్ వస్తే గింజలు ఖాళీగా ఉంటాయి.",
+        "action": "ఆకు బ్లాస్ట్ పెరుగుతుంటే లేదా మెడ బ్లాస్ట్ మొదలైతే అదే రోజు KVKని సంప్రదించండి. సలహా ఉంటేనే CIBRC ఆమోదిత బ్లాస్ట్ మందును లేబుల్ మోతాదులో వాడండి. నత్రజని పెంచవద్దు.",
+        "prevention": "ఈ ఏడాది నిరోధక రకాలు, సమతుల్య నత్రజని, ధృవీకృత విత్తనం.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, ఒడిశా, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "ਝੋਨਾ — ਬਲਾਸਟ",
+        "what": "ਹੀਰੇ/ਅੱਖ ਆਕਾਰ ਦੇ ਸਲੇਟੀ ਧੱਬੇ; ਗਰਦਨ ਬਲਾਸਟ ਨਾਲ ਦਾਣਾ ਖਾਲੀ ਰਹਿ ਸਕਦਾ ਹੈ।",
+        "action": "ਪੱਤਾ ਬਲਾਸਟ ਵਧ ਰਿਹਾ ਹੋਵੇ ਜਾਂ ਗਰਦਨ ਤੇ ਸ਼ੁਰੂ ਹੋਵੇ ਤਾਂ ਉਸੇ ਦਿਨ ਕੇਵੀਕੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਬਲਾਸਟ ਫਫੂੰਦਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ। ਨਾਈਟ੍ਰੋਜਨ ਨਾ ਵਧਾਓ।",
+        "prevention": "ਰੋਧਕ ਕਿਸਮਾਂ, ਸੰਤੁਲਿਤ ਨਾਈਟ੍ਰੋਜਨ, ਪ੍ਰਮਾਣਿਤ ਬੀਜ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਓਡੀਸ਼ਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Rice___Brown_spot": {
+      "en": {
+        "name": "Rice — brown spot",
+        "what": "Brown oval spots on leaves and grain; often a fertility and water-stress problem as much as a fungus problem.",
+        "action": "Confirm fungus vs bacterium vs virus vs insect before buying a chemical. Use only a CIBRC-approved product if the local KVK / ANGRAU / PJTSAU / PAU advisory recommends one, at the labelled dose.",
+        "prevention": "Recommended varieties, certified seed, balanced fertilizer, and not running drainage from a diseased field into a healthy one.",
+        "regions": "Andhra Pradesh, Telangana, Odisha, Punjab, Haryana and other Indian rice belts."
+      },
+      "hi": {
+        "name": "धान — भूरा धब्बा",
+        "what": "Brown oval spots on leaves and grain; often a fertility and water-stress problem as much as a fungus problem.",
+        "action": "रसायन से पहले कारण पक्का करें। केवीके सलाह पर ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, प्रमाणित बीज, संतुलित खाद।",
+        "regions": "आंध्र, तेलंगाना, ओडिशा, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "వరి — బ్రౌన్ స్పాట్",
+        "what": "Brown oval spots on leaves and grain; often a fertility and water-stress problem as much as a fungus problem.",
+        "action": "రసాయనం కొనే ముందు కారణం నిర్ధారించండి. KVK సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, ధృవీకృత విత్తనం, సమతుల్య ఎరువులు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, ఒడిశా, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "ਝੋਨਾ — ਭੂਰਾ ਧੱਬਾ",
+        "what": "Brown oval spots on leaves and grain; often a fertility and water-stress problem as much as a fungus problem.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਕਾਰਨ ਪੱਕਾ ਕਰੋ। ਕੇਵੀਕੇ ਸਲਾਹ ਤੇ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਪ੍ਰਮਾਣਿਤ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਓਡੀਸ਼ਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Rice___Tungro": {
+      "en": {
+        "name": "Rice — tungro virus (leafhopper-borne)",
+        "what": "Stunted plants, yellow-orange leaves, reduced tillering. Spread by green leafhoppers, not by a sprayable fungus. Rogue early and manage hoppers only at KVK thresholds.",
+        "action": "Confirm fungus vs bacterium vs virus vs insect before buying a chemical. Use only a CIBRC-approved product if the local KVK / ANGRAU / PJTSAU / PAU advisory recommends one, at the labelled dose.",
+        "prevention": "Recommended varieties, certified seed, balanced fertilizer, and not running drainage from a diseased field into a healthy one.",
+        "regions": "Andhra Pradesh, Telangana, Odisha, Punjab, Haryana and other Indian rice belts."
+      },
+      "hi": {
+        "name": "धान — टुंगरो विषाणु",
+        "what": "Stunted plants, yellow-orange leaves, reduced tillering. Spread by green leafhoppers, not by a sprayable fungus. Rogue early and manage hoppers only at KVK thresholds.",
+        "action": "रसायन से पहले कारण पक्का करें। केवीके सलाह पर ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, प्रमाणित बीज, संतुलित खाद।",
+        "regions": "आंध्र, तेलंगाना, ओडिशा, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "వరి — టుంగ్రో వైరస్",
+        "what": "Stunted plants, yellow-orange leaves, reduced tillering. Spread by green leafhoppers, not by a sprayable fungus. Rogue early and manage hoppers only at KVK thresholds.",
+        "action": "రసాయనం కొనే ముందు కారణం నిర్ధారించండి. KVK సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, ధృవీకృత విత్తనం, సమతుల్య ఎరువులు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, ఒడిశా, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "ਝੋਨਾ — ਟੁੰਗਰੋ ਵਿਸ਼ਾਣੂ",
+        "what": "Stunted plants, yellow-orange leaves, reduced tillering. Spread by green leafhoppers, not by a sprayable fungus. Rogue early and manage hoppers only at KVK thresholds.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਕਾਰਨ ਪੱਕਾ ਕਰੋ। ਕੇਵੀਕੇ ਸਲਾਹ ਤੇ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਪ੍ਰਮਾਣਿਤ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਓਡੀਸ਼ਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Rice___Leaf_scald": {
+      "en": {
+        "name": "Rice — leaf scald",
+        "what": "Zebra-like or scalded lesions from the tip or edge in humid high-rainfall rice. Reduce dense high-N canopies; ask KVK before any spray.",
+        "action": "Confirm fungus vs bacterium vs virus vs insect before buying a chemical. Use only a CIBRC-approved product if the local KVK / ANGRAU / PJTSAU / PAU advisory recommends one, at the labelled dose.",
+        "prevention": "Recommended varieties, certified seed, balanced fertilizer, and not running drainage from a diseased field into a healthy one.",
+        "regions": "Andhra Pradesh, Telangana, Odisha, Punjab, Haryana and other Indian rice belts."
+      },
+      "hi": {
+        "name": "धान — लीफ स्कॉल्ड",
+        "what": "Zebra-like or scalded lesions from the tip or edge in humid high-rainfall rice. Reduce dense high-N canopies; ask KVK before any spray.",
+        "action": "रसायन से पहले कारण पक्का करें। केवीके सलाह पर ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, प्रमाणित बीज, संतुलित खाद।",
+        "regions": "आंध्र, तेलंगाना, ओडिशा, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "వరి — లీఫ్ స్కాల్డ్",
+        "what": "Zebra-like or scalded lesions from the tip or edge in humid high-rainfall rice. Reduce dense high-N canopies; ask KVK before any spray.",
+        "action": "రసాయనం కొనే ముందు కారణం నిర్ధారించండి. KVK సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, ధృవీకృత విత్తనం, సమతుల్య ఎరువులు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, ఒడిశా, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "ਝੋਨਾ — ਲੀਫ ਸਕਾਲਡ",
+        "what": "Zebra-like or scalded lesions from the tip or edge in humid high-rainfall rice. Reduce dense high-N canopies; ask KVK before any spray.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਕਾਰਨ ਪੱਕਾ ਕਰੋ। ਕੇਵੀਕੇ ਸਲਾਹ ਤੇ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਪ੍ਰਮਾਣਿਤ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਓਡੀਸ਼ਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Rice___Narrow_Brown_Leaf_Spot": {
+      "en": {
+        "name": "Rice — narrow brown leaf spot",
+        "what": "Thin brown linear lesions. Usually minor unless the variety is susceptible and fertility is poor. Correct nutrition first.",
+        "action": "Confirm fungus vs bacterium vs virus vs insect before buying a chemical. Use only a CIBRC-approved product if the local KVK / ANGRAU / PJTSAU / PAU advisory recommends one, at the labelled dose.",
+        "prevention": "Recommended varieties, certified seed, balanced fertilizer, and not running drainage from a diseased field into a healthy one.",
+        "regions": "Andhra Pradesh, Telangana, Odisha, Punjab, Haryana and other Indian rice belts."
+      },
+      "hi": {
+        "name": "धान — संकरा भूरा धब्बा",
+        "what": "Thin brown linear lesions. Usually minor unless the variety is susceptible and fertility is poor. Correct nutrition first.",
+        "action": "रसायन से पहले कारण पक्का करें। केवीके सलाह पर ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, प्रमाणित बीज, संतुलित खाद।",
+        "regions": "आंध्र, तेलंगाना, ओडिशा, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "వరి — సన్నని గోధుమ మచ్చ",
+        "what": "Thin brown linear lesions. Usually minor unless the variety is susceptible and fertility is poor. Correct nutrition first.",
+        "action": "రసాయనం కొనే ముందు కారణం నిర్ధారించండి. KVK సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, ధృవీకృత విత్తనం, సమతుల్య ఎరువులు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, ఒడిశా, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "ਝੋਨਾ — ਤੰਗ ਭੂਰਾ ਧੱਬਾ",
+        "what": "Thin brown linear lesions. Usually minor unless the variety is susceptible and fertility is poor. Correct nutrition first.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਕਾਰਨ ਪੱਕਾ ਕਰੋ। ਕੇਵੀਕੇ ਸਲਾਹ ਤੇ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਪ੍ਰਮਾਣਿਤ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਓਡੀਸ਼ਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Rice___Sheath_Blight": {
+      "en": {
+        "name": "Rice — sheath blight",
+        "what": "Grey-green to straw lesions on the sheath at the water line in dense high-N crops; can lodge the crop.",
+        "action": "Confirm fungus vs bacterium vs virus vs insect before buying a chemical. Use only a CIBRC-approved product if the local KVK / ANGRAU / PJTSAU / PAU advisory recommends one, at the labelled dose.",
+        "prevention": "Recommended varieties, certified seed, balanced fertilizer, and not running drainage from a diseased field into a healthy one.",
+        "regions": "Andhra Pradesh, Telangana, Odisha, Punjab, Haryana and other Indian rice belts."
+      },
+      "hi": {
+        "name": "धान — शीथ ब्लाइट",
+        "what": "Grey-green to straw lesions on the sheath at the water line in dense high-N crops; can lodge the crop.",
+        "action": "रसायन से पहले कारण पक्का करें। केवीके सलाह पर ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, प्रमाणित बीज, संतुलित खाद।",
+        "regions": "आंध्र, तेलंगाना, ओडिशा, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "వరి — షీత్ బ్లైట్",
+        "what": "Grey-green to straw lesions on the sheath at the water line in dense high-N crops; can lodge the crop.",
+        "action": "రసాయనం కొనే ముందు కారణం నిర్ధారించండి. KVK సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, ధృవీకృత విత్తనం, సమతుల్య ఎరువులు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, ఒడిశా, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "ਝੋਨਾ — ਸ਼ੀਥ ਬਲਾਈਟ",
+        "what": "Grey-green to straw lesions on the sheath at the water line in dense high-N crops; can lodge the crop.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਕਾਰਨ ਪੱਕਾ ਕਰੋ। ਕੇਵੀਕੇ ਸਲਾਹ ਤੇ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਪ੍ਰਮਾਣਿਤ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਓਡੀਸ਼ਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Rice___Rice_Hispa": {
+      "en": {
+        "name": "Rice — rice hispa (insect scarring)",
+        "what": "White streaks from hispa beetles, not a fungus. Check both sides of the leaf for the insect. Do not spray a fungicide for hispa.",
+        "action": "Confirm fungus vs bacterium vs virus vs insect before buying a chemical. Use only a CIBRC-approved product if the local KVK / ANGRAU / PJTSAU / PAU advisory recommends one, at the labelled dose.",
+        "prevention": "Recommended varieties, certified seed, balanced fertilizer, and not running drainage from a diseased field into a healthy one.",
+        "regions": "Andhra Pradesh, Telangana, Odisha, Punjab, Haryana and other Indian rice belts."
+      },
+      "hi": {
+        "name": "धान — राइस हिस्पा",
+        "what": "White streaks from hispa beetles, not a fungus. Check both sides of the leaf for the insect. Do not spray a fungicide for hispa.",
+        "action": "रसायन से पहले कारण पक्का करें। केवीके सलाह पर ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, प्रमाणित बीज, संतुलित खाद।",
+        "regions": "आंध्र, तेलंगाना, ओडिशा, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "వరి — రైస్ హిస్పా",
+        "what": "White streaks from hispa beetles, not a fungus. Check both sides of the leaf for the insect. Do not spray a fungicide for hispa.",
+        "action": "రసాయనం కొనే ముందు కారణం నిర్ధారించండి. KVK సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, ధృవీకృత విత్తనం, సమతుల్య ఎరువులు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, ఒడిశా, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "ਝੋਨਾ — ਰਾਈਸ ਹਿਸਪਾ",
+        "what": "White streaks from hispa beetles, not a fungus. Check both sides of the leaf for the insect. Do not spray a fungicide for hispa.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਕਾਰਨ ਪੱਕਾ ਕਰੋ। ਕੇਵੀਕੇ ਸਲਾਹ ਤੇ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਪ੍ਰਮਾਣਿਤ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਓਡੀਸ਼ਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Rice___healthy": {
+      "en": {
+        "name": "Rice — no disease detected (healthy)",
+        "what": "This leaf looks healthy. Keep weekly scouting for blast, bacterial blight and hoppers after cloudy humid spells.",
+        "action": "Confirm fungus vs bacterium vs virus vs insect before buying a chemical. Use only a CIBRC-approved product if the local KVK / ANGRAU / PJTSAU / PAU advisory recommends one, at the labelled dose.",
+        "prevention": "Recommended varieties, certified seed, balanced fertilizer, and not running drainage from a diseased field into a healthy one.",
+        "regions": "Andhra Pradesh, Telangana, Odisha, Punjab, Haryana and other Indian rice belts."
+      },
+      "hi": {
+        "name": "धान — स्वस्थ",
+        "what": "This leaf looks healthy. Keep weekly scouting for blast, bacterial blight and hoppers after cloudy humid spells.",
+        "action": "रसायन से पहले कारण पक्का करें। केवीके सलाह पर ही सीआईबीआरसी-अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "अनुशंसित किस्में, प्रमाणित बीज, संतुलित खाद।",
+        "regions": "आंध्र, तेलंगाना, ओडिशा, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "వరి — ఆరోగ్యంగా",
+        "what": "This leaf looks healthy. Keep weekly scouting for blast, bacterial blight and hoppers after cloudy humid spells.",
+        "action": "రసాయనం కొనే ముందు కారణం నిర్ధారించండి. KVK సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, ధృవీకృత విత్తనం, సమతుల్య ఎరువులు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, ఒడిశా, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "ਝੋਨਾ — ਸਿਹਤਮੰਦ",
+        "what": "This leaf looks healthy. Keep weekly scouting for blast, bacterial blight and hoppers after cloudy humid spells.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਕਾਰਨ ਪੱਕਾ ਕਰੋ। ਕੇਵੀਕੇ ਸਲਾਹ ਤੇ ਹੀ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਪ੍ਰਮਾਣਿਤ ਬੀਜ, ਸੰਤੁਲਿਤ ਖਾਦ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਓਡੀਸ਼ਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Sugarcane___Red_rot": {
+      "en": {
+        "name": "Sugarcane — red rot (priority stalk disease)",
+        "what": "Leaves yellow and dry; a split cane shows red tissue with white cross-patches. Often enters through setts, nodes or borer holes. A major ratoon decline disease.",
+        "action": "Rogue and destroy infected clumps; do not use them as seed. Do not ratoon a badly affected field — plough out and rotate as the cane officer advises. Next planting: certified disease-free setts of a recommended resistant variety and the local sett treatment (hot water or an approved dip). Control borers. There is no reliable cure for a cane already rotting inside.",
+        "prevention": "Resistant varieties notified for UP, Maharashtra, AP and Telangana (confirm the current list). Clean seed, timely harvest, limited ratoons, drainage.",
+        "regions": "Uttar Pradesh, Maharashtra (Daphal & Koli belt), Andhra Pradesh, Telangana, Tamil Nadu, Bihar."
+      },
+      "hi": {
+        "name": "गन्ना — लाल सड़न (रेड रॉट)",
+        "what": "पत्तियाँ पीली-सूखी; चीरने पर अंदर लाल ऊतक और सफेद आड़ी धारियाँ। पेड़ी में नुकसान अधिक।",
+        "action": "संक्रमित गुच्छे नष्ट करें, बीज न बनाएँ। बुरी तरह प्रभावित खेत की पेड़ी न रखें। अगली बुआई में प्रमाणित सेट और स्थानीय सेट-उपचार अपनाएँ। छेदक नियंत्रित करें। अंदर से सड़ चुके गन्ने का भरोसेमंद इलाज नहीं है।",
+        "prevention": "अनुशंसित प्रतिरोधी किस्में, स्वच्छ बीज, समय पर कटाई, जलभराव न हो।",
+        "regions": "उत्तर प्रदेश, महाराष्ट्र, आंध्र प्रदेश, तेलंगाना, तमिलनाडु, बिहार।"
+      },
+      "te": {
+        "name": "చెరకు — ఎర్ర కుళ్ళు (రెడ్ రాట్)",
+        "what": "ఆకులు పసుపు-ఎండుతాయి; చీల్చితే లోపల ఎర్రటి కణజాలం, తెల్లని అడ్డు గీతలు. రటూన్‌లో నష్టం ఎక్కువ.",
+        "action": "సోకిన గుత్తులను నాశనం చేయండి; విత్తనంగా వాడవద్దు. తీవ్రమైన పొలాన్ని రటూన్ చేయవద్దు. తర్వాత ధృవీకృత సెట్లు మరియు స్థానిక సెట్-చికిత్స పాటించండి. తొలుచు పురుగులను నియంత్రించండి. లోపల కుళ్ళిన చెరకుకు నమ్మకమైన చికిత్స లేదు.",
+        "prevention": "నిరోధక రకాలు, శుభ్రమైన విత్తనం, సమయానికి కోత, నీరు నిలవకుండా చూడండి.",
+        "regions": "ఉత్తరప్రదేశ్, మహారాష్ట్ర, ఆంధ్రప్రదేశ్, తెలంగాణ, తమిళనాడు, బీహార్."
+      },
+      "pa": {
+        "name": "ਗੰਨਾ — ਲਾਲ ਸੜਨ (ਰੈਡ ਰਾਟ)",
+        "what": "ਪੱਤੇ ਪੀਲੇ-ਸੁੱਕਦੇ ਹਨ; ਚੀਰਨ ਤੇ ਅੰਦਰ ਲਾਲ ਉਤਕ ਅਤੇ ਚਿੱਟੀਆਂ ਆੜੀਆਂ ਧਾਰੀਆਂ। ਪੇੜੀ ਵਿੱਚ ਨੁਕਸਾਨ ਵੱਧ।",
+        "action": "ਸੰਕਰਮਿਤ ਗੁੱਛੇ ਨਸ਼ਟ ਕਰੋ, ਬੀਜ ਨਾ ਬਣਾਓ। ਬੁਰੀ ਤਰ੍ਹਾਂ ਪ੍ਰਭਾਵਿਤ ਖੇਤ ਦੀ ਪੇੜੀ ਨਾ ਰੱਖੋ। ਅਗਲੀ ਬਿਜਾਈ ਲਈ ਪ੍ਰਮਾਣਿਤ ਸੈੱਟ ਅਤੇ ਸਥਾਨਕ ਸੈੱਟ-ਉਪਚਾਰ ਵਰਤੋ। ਛੇਦਕ ਕੰਟਰੋਲ ਕਰੋ।",
+        "prevention": "ਰੋਧਕ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਵਕਤ ਸਿਰ ਕਟਾਈ, ਜਲ ਭਰਾਅ ਨਾ ਹੋਣ ਦਿਓ।",
+        "regions": "ਉੱਤਰ ਪ੍ਰਦੇਸ਼, ਮਹਾਰਾਸ਼ਟਰ, ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼, ਤੇਲੰਗਾਨਾ, ਤਮਿਲਨਾਡੂ, ਬਿਹਾਰ।"
+      }
+    },
+    "Sugarcane___Mosaic": {
+      "en": {
+        "name": "Sugarcane — mosaic virus",
+        "what": "Light and dark green mosaic streaks on young leaves. Spread by infected setts and aphids. No chemical cure — replace with virus-free seed of a tolerant variety.",
+        "action": "Do not take setts from symptomatic clumps. Virus or phytoplasma suspects need clean seed, not a fungicide. For rust, use a CIBRC-approved product only if the local advisory says so.",
+        "prevention": "Certified or treated setts of recommended varieties for UP, Maharashtra, AP and Telangana; limited ratoons; borer and aphid IPM; drainage.",
+        "regions": "Uttar Pradesh, Maharashtra, Andhra Pradesh, Telangana, Tamil Nadu."
+      },
+      "hi": {
+        "name": "गन्ना — मोज़ेक विषाणु",
+        "what": "Light and dark green mosaic streaks on young leaves. Spread by infected setts and aphids. No chemical cure — replace with virus-free seed of a tolerant variety.",
+        "action": "लक्षण वाले गुच्छों से सेट न लें। विषाणु संदेह पर रसायन से पौधा नहीं बचता — बीज बदलें और गन्ना अधिकारी / केवीके से पूछें।",
+        "prevention": "प्रमाणित सेट, सीमित पेड़ी, छेदक-माहू आईपीएम, निकासी।",
+        "regions": "यूपी, महाराष्ट्र, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "చెరకు — మొజాయిక్ వైరస్",
+        "what": "Light and dark green mosaic streaks on young leaves. Spread by infected setts and aphids. No chemical cure — replace with virus-free seed of a tolerant variety.",
+        "action": "లక్షణాలున్న గుత్తుల నుంచి సెట్లు తీసుకోవద్దు. వైరస్ అనుమానం ఉంటే రసాయనంతో నయం కాదు — విత్తనం మార్చి చెరకు అధికారి / KVKని అడగండి.",
+        "prevention": "ధృవీకృత సెట్లు, పరిమిత రటూన్లు, తొలుచు పురుగు IPM.",
+        "regions": "యూపీ, మహారాష్ట్ర, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਗੰਨਾ — ਮੋਜ਼ੇਕ ਵਿਸ਼ਾਣੂ",
+        "what": "Light and dark green mosaic streaks on young leaves. Spread by infected setts and aphids. No chemical cure — replace with virus-free seed of a tolerant variety.",
+        "action": "ਲੱਛਣ ਵਾਲੇ ਗੁੱਛਿਆਂ ਤੋਂ ਸੈੱਟ ਨਾ ਲਓ। ਵਿਸ਼ਾਣੂ ਸ਼ੱਕ ਹੋਵੇ ਤਾਂ ਰਸਾਇਣ ਨਾਲ ਪੌਦਾ ਨਹੀਂ ਬਚਦਾ — ਬੀਜ ਬਦਲੋ ਅਤੇ ਗੰਨਾ ਅਫ਼ਸਰ / ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਪ੍ਰਮਾਣਿਤ ਸੈੱਟ, ਸੀਮਤ ਪੇੜੀ, ਛੇਦਕ ਆਈਪੀਐਮ।",
+        "regions": "ਯੂਪੀ, ਮਹਾਰਾਸ਼ਟਰ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Sugarcane___Rust": {
+      "en": {
+        "name": "Sugarcane — rust",
+        "what": "Orange to brown elongated pustules shedding rusty dust. Variety choice is often the real control; a fungicide only if the local advisory says the threshold is crossed.",
+        "action": "Do not take setts from symptomatic clumps. Virus or phytoplasma suspects need clean seed, not a fungicide. For rust, use a CIBRC-approved product only if the local advisory says so.",
+        "prevention": "Certified or treated setts of recommended varieties for UP, Maharashtra, AP and Telangana; limited ratoons; borer and aphid IPM; drainage.",
+        "regions": "Uttar Pradesh, Maharashtra, Andhra Pradesh, Telangana, Tamil Nadu."
+      },
+      "hi": {
+        "name": "गन्ना — रतुआ",
+        "what": "Orange to brown elongated pustules shedding rusty dust. Variety choice is often the real control; a fungicide only if the local advisory says the threshold is crossed.",
+        "action": "लक्षण वाले गुच्छों से सेट न लें। विषाणु संदेह पर रसायन से पौधा नहीं बचता — बीज बदलें और गन्ना अधिकारी / केवीके से पूछें।",
+        "prevention": "प्रमाणित सेट, सीमित पेड़ी, छेदक-माहू आईपीएम, निकासी।",
+        "regions": "यूपी, महाराष्ट्र, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "చెరకు — తుప్పు",
+        "what": "Orange to brown elongated pustules shedding rusty dust. Variety choice is often the real control; a fungicide only if the local advisory says the threshold is crossed.",
+        "action": "లక్షణాలున్న గుత్తుల నుంచి సెట్లు తీసుకోవద్దు. వైరస్ అనుమానం ఉంటే రసాయనంతో నయం కాదు — విత్తనం మార్చి చెరకు అధికారి / KVKని అడగండి.",
+        "prevention": "ధృవీకృత సెట్లు, పరిమిత రటూన్లు, తొలుచు పురుగు IPM.",
+        "regions": "యూపీ, మహారాష్ట్ర, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਗੰਨਾ — ਰਤੂਆ",
+        "what": "Orange to brown elongated pustules shedding rusty dust. Variety choice is often the real control; a fungicide only if the local advisory says the threshold is crossed.",
+        "action": "ਲੱਛਣ ਵਾਲੇ ਗੁੱਛਿਆਂ ਤੋਂ ਸੈੱਟ ਨਾ ਲਓ। ਵਿਸ਼ਾਣੂ ਸ਼ੱਕ ਹੋਵੇ ਤਾਂ ਰਸਾਇਣ ਨਾਲ ਪੌਦਾ ਨਹੀਂ ਬਚਦਾ — ਬੀਜ ਬਦਲੋ ਅਤੇ ਗੰਨਾ ਅਫ਼ਸਰ / ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਪ੍ਰਮਾਣਿਤ ਸੈੱਟ, ਸੀਮਤ ਪੇੜੀ, ਛੇਦਕ ਆਈਪੀਐਮ।",
+        "regions": "ਯੂਪੀ, ਮਹਾਰਾਸ਼ਟਰ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Sugarcane___Yellow_leaf": {
+      "en": {
+        "name": "Sugarcane — yellow leaf (YLS)",
+        "what": "Midrib yellowing of young leaves and reduced growth. Typically managed with clean seed and tolerant varieties, not a routine fungicide.",
+        "action": "Do not take setts from symptomatic clumps. Virus or phytoplasma suspects need clean seed, not a fungicide. For rust, use a CIBRC-approved product only if the local advisory says so.",
+        "prevention": "Certified or treated setts of recommended varieties for UP, Maharashtra, AP and Telangana; limited ratoons; borer and aphid IPM; drainage.",
+        "regions": "Uttar Pradesh, Maharashtra, Andhra Pradesh, Telangana, Tamil Nadu."
+      },
+      "hi": {
+        "name": "गन्ना — पीली पत्ती",
+        "what": "Midrib yellowing of young leaves and reduced growth. Typically managed with clean seed and tolerant varieties, not a routine fungicide.",
+        "action": "लक्षण वाले गुच्छों से सेट न लें। विषाणु संदेह पर रसायन से पौधा नहीं बचता — बीज बदलें और गन्ना अधिकारी / केवीके से पूछें।",
+        "prevention": "प्रमाणित सेट, सीमित पेड़ी, छेदक-माहू आईपीएम, निकासी।",
+        "regions": "यूपी, महाराष्ट्र, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "చెరకు — పసుపు ఆకు",
+        "what": "Midrib yellowing of young leaves and reduced growth. Typically managed with clean seed and tolerant varieties, not a routine fungicide.",
+        "action": "లక్షణాలున్న గుత్తుల నుంచి సెట్లు తీసుకోవద్దు. వైరస్ అనుమానం ఉంటే రసాయనంతో నయం కాదు — విత్తనం మార్చి చెరకు అధికారి / KVKని అడగండి.",
+        "prevention": "ధృవీకృత సెట్లు, పరిమిత రటూన్లు, తొలుచు పురుగు IPM.",
+        "regions": "యూపీ, మహారాష్ట్ర, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਗੰਨਾ — ਪੀਲਾ ਪੱਤਾ",
+        "what": "Midrib yellowing of young leaves and reduced growth. Typically managed with clean seed and tolerant varieties, not a routine fungicide.",
+        "action": "ਲੱਛਣ ਵਾਲੇ ਗੁੱਛਿਆਂ ਤੋਂ ਸੈੱਟ ਨਾ ਲਓ। ਵਿਸ਼ਾਣੂ ਸ਼ੱਕ ਹੋਵੇ ਤਾਂ ਰਸਾਇਣ ਨਾਲ ਪੌਦਾ ਨਹੀਂ ਬਚਦਾ — ਬੀਜ ਬਦਲੋ ਅਤੇ ਗੰਨਾ ਅਫ਼ਸਰ / ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਪ੍ਰਮਾਣਿਤ ਸੈੱਟ, ਸੀਮਤ ਪੇੜੀ, ਛੇਦਕ ਆਈਪੀਐਮ।",
+        "regions": "ਯੂਪੀ, ਮਹਾਰਾਸ਼ਟਰ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Sugarcane___White_leaf": {
+      "en": {
+        "name": "Sugarcane — white / pale leaf",
+        "what": "Pale or whitish leaves and stunted growth. This can be white-leaf phytoplasma or another systemic problem. Do not use these clumps as seed; ask the cane officer / KVK before any spray.",
+        "action": "Do not take setts from symptomatic clumps. Virus or phytoplasma suspects need clean seed, not a fungicide. For rust, use a CIBRC-approved product only if the local advisory says so.",
+        "prevention": "Certified or treated setts of recommended varieties for UP, Maharashtra, AP and Telangana; limited ratoons; borer and aphid IPM; drainage.",
+        "regions": "Uttar Pradesh, Maharashtra, Andhra Pradesh, Telangana, Tamil Nadu."
+      },
+      "hi": {
+        "name": "गन्ना — सफेद / फीकी पत्ती",
+        "what": "Pale or whitish leaves and stunted growth. This can be white-leaf phytoplasma or another systemic problem. Do not use these clumps as seed; ask the cane officer / KVK before any spray.",
+        "action": "लक्षण वाले गुच्छों से सेट न लें। विषाणु संदेह पर रसायन से पौधा नहीं बचता — बीज बदलें और गन्ना अधिकारी / केवीके से पूछें।",
+        "prevention": "प्रमाणित सेट, सीमित पेड़ी, छेदक-माहू आईपीएम, निकासी।",
+        "regions": "यूपी, महाराष्ट्र, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "చెరకు — తెల్ల / పాలిపోయిన ఆకు",
+        "what": "Pale or whitish leaves and stunted growth. This can be white-leaf phytoplasma or another systemic problem. Do not use these clumps as seed; ask the cane officer / KVK before any spray.",
+        "action": "లక్షణాలున్న గుత్తుల నుంచి సెట్లు తీసుకోవద్దు. వైరస్ అనుమానం ఉంటే రసాయనంతో నయం కాదు — విత్తనం మార్చి చెరకు అధికారి / KVKని అడగండి.",
+        "prevention": "ధృవీకృత సెట్లు, పరిమిత రటూన్లు, తొలుచు పురుగు IPM.",
+        "regions": "యూపీ, మహారాష్ట్ర, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਗੰਨਾ — ਚਿੱਟਾ / ਫਿੱਕਾ ਪੱਤਾ",
+        "what": "Pale or whitish leaves and stunted growth. This can be white-leaf phytoplasma or another systemic problem. Do not use these clumps as seed; ask the cane officer / KVK before any spray.",
+        "action": "ਲੱਛਣ ਵਾਲੇ ਗੁੱਛਿਆਂ ਤੋਂ ਸੈੱਟ ਨਾ ਲਓ। ਵਿਸ਼ਾਣੂ ਸ਼ੱਕ ਹੋਵੇ ਤਾਂ ਰਸਾਇਣ ਨਾਲ ਪੌਦਾ ਨਹੀਂ ਬਚਦਾ — ਬੀਜ ਬਦਲੋ ਅਤੇ ਗੰਨਾ ਅਫ਼ਸਰ / ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਪ੍ਰਮਾਣਿਤ ਸੈੱਟ, ਸੀਮਤ ਪੇੜੀ, ਛੇਦਕ ਆਈਪੀਐਮ।",
+        "regions": "ਯੂਪੀ, ਮਹਾਰਾਸ਼ਟਰ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Sugarcane___healthy": {
+      "en": {
+        "name": "Sugarcane — no disease detected (healthy)",
+        "what": "This leaf looks healthy. Continue sett hygiene, borer scouting and ratoon management.",
+        "action": "Do not take setts from symptomatic clumps. Virus or phytoplasma suspects need clean seed, not a fungicide. For rust, use a CIBRC-approved product only if the local advisory says so.",
+        "prevention": "Certified or treated setts of recommended varieties for UP, Maharashtra, AP and Telangana; limited ratoons; borer and aphid IPM; drainage.",
+        "regions": "Uttar Pradesh, Maharashtra, Andhra Pradesh, Telangana, Tamil Nadu."
+      },
+      "hi": {
+        "name": "गन्ना — स्वस्थ",
+        "what": "This leaf looks healthy. Continue sett hygiene, borer scouting and ratoon management.",
+        "action": "लक्षण वाले गुच्छों से सेट न लें। विषाणु संदेह पर रसायन से पौधा नहीं बचता — बीज बदलें और गन्ना अधिकारी / केवीके से पूछें।",
+        "prevention": "प्रमाणित सेट, सीमित पेड़ी, छेदक-माहू आईपीएम, निकासी।",
+        "regions": "यूपी, महाराष्ट्र, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "చెరకు — ఆరోగ్యంగా",
+        "what": "This leaf looks healthy. Continue sett hygiene, borer scouting and ratoon management.",
+        "action": "లక్షణాలున్న గుత్తుల నుంచి సెట్లు తీసుకోవద్దు. వైరస్ అనుమానం ఉంటే రసాయనంతో నయం కాదు — విత్తనం మార్చి చెరకు అధికారి / KVKని అడగండి.",
+        "prevention": "ధృవీకృత సెట్లు, పరిమిత రటూన్లు, తొలుచు పురుగు IPM.",
+        "regions": "యూపీ, మహారాష్ట్ర, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਗੰਨਾ — ਸਿਹਤਮੰਦ",
+        "what": "This leaf looks healthy. Continue sett hygiene, borer scouting and ratoon management.",
+        "action": "ਲੱਛਣ ਵਾਲੇ ਗੁੱਛਿਆਂ ਤੋਂ ਸੈੱਟ ਨਾ ਲਓ। ਵਿਸ਼ਾਣੂ ਸ਼ੱਕ ਹੋਵੇ ਤਾਂ ਰਸਾਇਣ ਨਾਲ ਪੌਦਾ ਨਹੀਂ ਬਚਦਾ — ਬੀਜ ਬਦਲੋ ਅਤੇ ਗੰਨਾ ਅਫ਼ਸਰ / ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਪ੍ਰਮਾਣਿਤ ਸੈੱਟ, ਸੀਮਤ ਪੇੜੀ, ਛੇਦਕ ਆਈਪੀਐਮ।",
+        "regions": "ਯੂਪੀ, ਮਹਾਰਾਸ਼ਟਰ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Corn___Cercospora_leaf_spot Gray_leaf_spot": {
+      "en": {
+        "name": "Maize — grey leaf spot (Cercospora)",
+        "what": "Rectangular grey-tan lesions between the veins. Builds up in humid weather and continuous maize residue.",
+        "action": "If lesions climb towards the ear leaf before grain fill, ask KVK whether a CIBRC-approved fungicide is justified. Manage residue and avoid back-to-back susceptible maize. Confirm it is not a nutrient streak or drought scorch.",
+        "prevention": "Recommended hybrids, rotation with wheat/rice/legumes, balanced fertility.",
+        "regions": "Punjab, Haryana, UP, Bihar, AP, Telangana and other Indian maize belts."
+      },
+      "hi": {
+        "name": "मक्का — grey leaf spot (Cercospora)",
+        "what": "Rectangular grey-tan lesions between the veins. Builds up in humid weather and continuous maize residue.",
+        "action": "दाना भरने से पहले दाग बाली पत्ती तक चढ़ें तो केवीके से पूछें। अवशेष और लगातार संवेदनशील मक्का से बचें।",
+        "prevention": "अनुशंसित हाइब्रिड, फसल चक्र, संतुलित खाद।",
+        "regions": "पंजाब, हरियाणा, यूपी, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "మొక్కజొన్న — grey leaf spot (Cercospora)",
+        "what": "Rectangular grey-tan lesions between the veins. Builds up in humid weather and continuous maize residue.",
+        "action": "గింజ నింపే ముందు మచ్చలు కంకి ఆకు వైపు ఎక్కితే KVKని అడగండి. వ్యర్థాలను నివారించండి.",
+        "prevention": "సిఫారసు హైబ్రిడ్లు, పంట మార్పిడి.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਮੱਕੀ — grey leaf spot (Cercospora)",
+        "what": "Rectangular grey-tan lesions between the veins. Builds up in humid weather and continuous maize residue.",
+        "action": "ਦਾਣਾ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਧੱਬੇ ਸਿੱਟਾ-ਪੱਤੇ ਵੱਲ ਚੜ੍ਹਣ ਤੇ ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਹਾਈਬ੍ਰਿਡ, ਫਸਲ ਚੱਕਰ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+      "en": {
+        "name": "Maize — grey leaf spot (Cercospora)",
+        "what": "Rectangular grey-tan lesions between the veins. Builds up in humid weather and continuous maize residue.",
+        "action": "If lesions climb towards the ear leaf before grain fill, ask KVK whether a CIBRC-approved fungicide is justified. Manage residue and avoid back-to-back susceptible maize. Confirm it is not a nutrient streak or drought scorch.",
+        "prevention": "Recommended hybrids, rotation with wheat/rice/legumes, balanced fertility.",
+        "regions": "Punjab, Haryana, UP, Bihar, AP, Telangana and other Indian maize belts."
+      },
+      "hi": {
+        "name": "मक्का — grey leaf spot (Cercospora)",
+        "what": "Rectangular grey-tan lesions between the veins. Builds up in humid weather and continuous maize residue.",
+        "action": "दाना भरने से पहले दाग बाली पत्ती तक चढ़ें तो केवीके से पूछें। अवशेष और लगातार संवेदनशील मक्का से बचें।",
+        "prevention": "अनुशंसित हाइब्रिड, फसल चक्र, संतुलित खाद।",
+        "regions": "पंजाब, हरियाणा, यूपी, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "మొక్కజొన్న — grey leaf spot (Cercospora)",
+        "what": "Rectangular grey-tan lesions between the veins. Builds up in humid weather and continuous maize residue.",
+        "action": "గింజ నింపే ముందు మచ్చలు కంకి ఆకు వైపు ఎక్కితే KVKని అడగండి. వ్యర్థాలను నివారించండి.",
+        "prevention": "సిఫారసు హైబ్రిడ్లు, పంట మార్పిడి.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਮੱਕੀ — grey leaf spot (Cercospora)",
+        "what": "Rectangular grey-tan lesions between the veins. Builds up in humid weather and continuous maize residue.",
+        "action": "ਦਾਣਾ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਧੱਬੇ ਸਿੱਟਾ-ਪੱਤੇ ਵੱਲ ਚੜ੍ਹਣ ਤੇ ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਹਾਈਬ੍ਰਿਡ, ਫਸਲ ਚੱਕਰ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Corn___Common_rust": {
+      "en": {
+        "name": "Maize — common rust",
+        "what": "Scattered brown-red pustules on leaves. Variety resistance is the main control.",
+        "action": "If lesions climb towards the ear leaf before grain fill, ask KVK whether a CIBRC-approved fungicide is justified. Manage residue and avoid back-to-back susceptible maize. Confirm it is not a nutrient streak or drought scorch.",
+        "prevention": "Recommended hybrids, rotation with wheat/rice/legumes, balanced fertility.",
+        "regions": "Punjab, Haryana, UP, Bihar, AP, Telangana and other Indian maize belts."
+      },
+      "hi": {
+        "name": "मक्का — common rust",
+        "what": "Scattered brown-red pustules on leaves. Variety resistance is the main control.",
+        "action": "दाना भरने से पहले दाग बाली पत्ती तक चढ़ें तो केवीके से पूछें। अवशेष और लगातार संवेदनशील मक्का से बचें।",
+        "prevention": "अनुशंसित हाइब्रिड, फसल चक्र, संतुलित खाद।",
+        "regions": "पंजाब, हरियाणा, यूपी, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "మొక్కజొన్న — common rust",
+        "what": "Scattered brown-red pustules on leaves. Variety resistance is the main control.",
+        "action": "గింజ నింపే ముందు మచ్చలు కంకి ఆకు వైపు ఎక్కితే KVKని అడగండి. వ్యర్థాలను నివారించండి.",
+        "prevention": "సిఫారసు హైబ్రిడ్లు, పంట మార్పిడి.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਮੱਕੀ — common rust",
+        "what": "Scattered brown-red pustules on leaves. Variety resistance is the main control.",
+        "action": "ਦਾਣਾ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਧੱਬੇ ਸਿੱਟਾ-ਪੱਤੇ ਵੱਲ ਚੜ੍ਹਣ ਤੇ ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਹਾਈਬ੍ਰਿਡ, ਫਸਲ ਚੱਕਰ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Corn_(maize)___Common_rust": {
+      "en": {
+        "name": "Maize — common rust",
+        "what": "Scattered brown-red pustules on leaves. Variety resistance is the main control.",
+        "action": "If lesions climb towards the ear leaf before grain fill, ask KVK whether a CIBRC-approved fungicide is justified. Manage residue and avoid back-to-back susceptible maize. Confirm it is not a nutrient streak or drought scorch.",
+        "prevention": "Recommended hybrids, rotation with wheat/rice/legumes, balanced fertility.",
+        "regions": "Punjab, Haryana, UP, Bihar, AP, Telangana and other Indian maize belts."
+      },
+      "hi": {
+        "name": "मक्का — common rust",
+        "what": "Scattered brown-red pustules on leaves. Variety resistance is the main control.",
+        "action": "दाना भरने से पहले दाग बाली पत्ती तक चढ़ें तो केवीके से पूछें। अवशेष और लगातार संवेदनशील मक्का से बचें।",
+        "prevention": "अनुशंसित हाइब्रिड, फसल चक्र, संतुलित खाद।",
+        "regions": "पंजाब, हरियाणा, यूपी, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "మొక్కజొన్న — common rust",
+        "what": "Scattered brown-red pustules on leaves. Variety resistance is the main control.",
+        "action": "గింజ నింపే ముందు మచ్చలు కంకి ఆకు వైపు ఎక్కితే KVKని అడగండి. వ్యర్థాలను నివారించండి.",
+        "prevention": "సిఫారసు హైబ్రిడ్లు, పంట మార్పిడి.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਮੱਕੀ — common rust",
+        "what": "Scattered brown-red pustules on leaves. Variety resistance is the main control.",
+        "action": "ਦਾਣਾ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਧੱਬੇ ਸਿੱਟਾ-ਪੱਤੇ ਵੱਲ ਚੜ੍ਹਣ ਤੇ ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਹਾਈਬ੍ਰਿਡ, ਫਸਲ ਚੱਕਰ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Corn___Northern_Leaf_Blight": {
+      "en": {
+        "name": "Maize — northern leaf blight",
+        "what": "Long cigar-shaped grey-green to tan lesions. Can cut grain fill if it reaches the ear leaf early.",
+        "action": "If lesions climb towards the ear leaf before grain fill, ask KVK whether a CIBRC-approved fungicide is justified. Manage residue and avoid back-to-back susceptible maize. Confirm it is not a nutrient streak or drought scorch.",
+        "prevention": "Recommended hybrids, rotation with wheat/rice/legumes, balanced fertility.",
+        "regions": "Punjab, Haryana, UP, Bihar, AP, Telangana and other Indian maize belts."
+      },
+      "hi": {
+        "name": "मक्का — northern leaf blight",
+        "what": "Long cigar-shaped grey-green to tan lesions. Can cut grain fill if it reaches the ear leaf early.",
+        "action": "दाना भरने से पहले दाग बाली पत्ती तक चढ़ें तो केवीके से पूछें। अवशेष और लगातार संवेदनशील मक्का से बचें।",
+        "prevention": "अनुशंसित हाइब्रिड, फसल चक्र, संतुलित खाद।",
+        "regions": "पंजाब, हरियाणा, यूपी, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "మొక్కజొన్న — northern leaf blight",
+        "what": "Long cigar-shaped grey-green to tan lesions. Can cut grain fill if it reaches the ear leaf early.",
+        "action": "గింజ నింపే ముందు మచ్చలు కంకి ఆకు వైపు ఎక్కితే KVKని అడగండి. వ్యర్థాలను నివారించండి.",
+        "prevention": "సిఫారసు హైబ్రిడ్లు, పంట మార్పిడి.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਮੱਕੀ — northern leaf blight",
+        "what": "Long cigar-shaped grey-green to tan lesions. Can cut grain fill if it reaches the ear leaf early.",
+        "action": "ਦਾਣਾ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਧੱਬੇ ਸਿੱਟਾ-ਪੱਤੇ ਵੱਲ ਚੜ੍ਹਣ ਤੇ ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਹਾਈਬ੍ਰਿਡ, ਫਸਲ ਚੱਕਰ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Corn_(maize)___Northern_Leaf_Blight": {
+      "en": {
+        "name": "Maize — northern leaf blight",
+        "what": "Long cigar-shaped grey-green to tan lesions. Can cut grain fill if it reaches the ear leaf early.",
+        "action": "If lesions climb towards the ear leaf before grain fill, ask KVK whether a CIBRC-approved fungicide is justified. Manage residue and avoid back-to-back susceptible maize. Confirm it is not a nutrient streak or drought scorch.",
+        "prevention": "Recommended hybrids, rotation with wheat/rice/legumes, balanced fertility.",
+        "regions": "Punjab, Haryana, UP, Bihar, AP, Telangana and other Indian maize belts."
+      },
+      "hi": {
+        "name": "मक्का — northern leaf blight",
+        "what": "Long cigar-shaped grey-green to tan lesions. Can cut grain fill if it reaches the ear leaf early.",
+        "action": "दाना भरने से पहले दाग बाली पत्ती तक चढ़ें तो केवीके से पूछें। अवशेष और लगातार संवेदनशील मक्का से बचें।",
+        "prevention": "अनुशंसित हाइब्रिड, फसल चक्र, संतुलित खाद।",
+        "regions": "पंजाब, हरियाणा, यूपी, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "మొక్కజొన్న — northern leaf blight",
+        "what": "Long cigar-shaped grey-green to tan lesions. Can cut grain fill if it reaches the ear leaf early.",
+        "action": "గింజ నింపే ముందు మచ్చలు కంకి ఆకు వైపు ఎక్కితే KVKని అడగండి. వ్యర్థాలను నివారించండి.",
+        "prevention": "సిఫారసు హైబ్రిడ్లు, పంట మార్పిడి.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਮੱਕੀ — northern leaf blight",
+        "what": "Long cigar-shaped grey-green to tan lesions. Can cut grain fill if it reaches the ear leaf early.",
+        "action": "ਦਾਣਾ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਧੱਬੇ ਸਿੱਟਾ-ਪੱਤੇ ਵੱਲ ਚੜ੍ਹਣ ਤੇ ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਹਾਈਬ੍ਰਿਡ, ਫਸਲ ਚੱਕਰ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Corn___healthy": {
+      "en": {
+        "name": "Maize — no disease detected (healthy)",
+        "what": "This leaf looks healthy. Keep watching for blight, rust and stem borers after tasseling.",
+        "action": "If lesions climb towards the ear leaf before grain fill, ask KVK whether a CIBRC-approved fungicide is justified. Manage residue and avoid back-to-back susceptible maize. Confirm it is not a nutrient streak or drought scorch.",
+        "prevention": "Recommended hybrids, rotation with wheat/rice/legumes, balanced fertility.",
+        "regions": "Punjab, Haryana, UP, Bihar, AP, Telangana and other Indian maize belts."
+      },
+      "hi": {
+        "name": "मक्का — no disease detected (healthy)",
+        "what": "This leaf looks healthy. Keep watching for blight, rust and stem borers after tasseling.",
+        "action": "दाना भरने से पहले दाग बाली पत्ती तक चढ़ें तो केवीके से पूछें। अवशेष और लगातार संवेदनशील मक्का से बचें।",
+        "prevention": "अनुशंसित हाइब्रिड, फसल चक्र, संतुलित खाद।",
+        "regions": "पंजाब, हरियाणा, यूपी, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "మొక్కజొన్న — no disease detected (healthy)",
+        "what": "This leaf looks healthy. Keep watching for blight, rust and stem borers after tasseling.",
+        "action": "గింజ నింపే ముందు మచ్చలు కంకి ఆకు వైపు ఎక్కితే KVKని అడగండి. వ్యర్థాలను నివారించండి.",
+        "prevention": "సిఫారసు హైబ్రిడ్లు, పంట మార్పిడి.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਮੱਕੀ — no disease detected (healthy)",
+        "what": "This leaf looks healthy. Keep watching for blight, rust and stem borers after tasseling.",
+        "action": "ਦਾਣਾ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਧੱਬੇ ਸਿੱਟਾ-ਪੱਤੇ ਵੱਲ ਚੜ੍ਹਣ ਤੇ ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਹਾਈਬ੍ਰਿਡ, ਫਸਲ ਚੱਕਰ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Corn_(maize)___healthy": {
+      "en": {
+        "name": "Maize — no disease detected (healthy)",
+        "what": "This leaf looks healthy. Keep watching for blight, rust and stem borers after tasseling.",
+        "action": "If lesions climb towards the ear leaf before grain fill, ask KVK whether a CIBRC-approved fungicide is justified. Manage residue and avoid back-to-back susceptible maize. Confirm it is not a nutrient streak or drought scorch.",
+        "prevention": "Recommended hybrids, rotation with wheat/rice/legumes, balanced fertility.",
+        "regions": "Punjab, Haryana, UP, Bihar, AP, Telangana and other Indian maize belts."
+      },
+      "hi": {
+        "name": "मक्का — no disease detected (healthy)",
+        "what": "This leaf looks healthy. Keep watching for blight, rust and stem borers after tasseling.",
+        "action": "दाना भरने से पहले दाग बाली पत्ती तक चढ़ें तो केवीके से पूछें। अवशेष और लगातार संवेदनशील मक्का से बचें।",
+        "prevention": "अनुशंसित हाइब्रिड, फसल चक्र, संतुलित खाद।",
+        "regions": "पंजाब, हरियाणा, यूपी, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "మొక్కజొన్న — no disease detected (healthy)",
+        "what": "This leaf looks healthy. Keep watching for blight, rust and stem borers after tasseling.",
+        "action": "గింజ నింపే ముందు మచ్చలు కంకి ఆకు వైపు ఎక్కితే KVKని అడగండి. వ్యర్థాలను నివారించండి.",
+        "prevention": "సిఫారసు హైబ్రిడ్లు, పంట మార్పిడి.",
+        "regions": "పంజాబ్, హర్యానా, యూపీ, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਮੱਕੀ — no disease detected (healthy)",
+        "what": "This leaf looks healthy. Keep watching for blight, rust and stem borers after tasseling.",
+        "action": "ਦਾਣਾ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਧੱਬੇ ਸਿੱਟਾ-ਪੱਤੇ ਵੱਲ ਚੜ੍ਹਣ ਤੇ ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਹਾਈਬ੍ਰਿਡ, ਫਸਲ ਚੱਕਰ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਯੂਪੀ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Tomato___Late_blight": {
+      "en": {
+        "name": "Tomato — late blight",
+        "what": "Rapid greasy grey-brown lesions in cool wet weather. Can destroy a crop in days. Follow the KVK late-blight schedule; do not save seed from blighted fruit.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Tomato — late blight",
+        "what": "Rapid greasy grey-brown lesions in cool wet weather. Can destroy a crop in days. Follow the KVK late-blight schedule; do not save seed from blighted fruit.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Tomato — late blight",
+        "what": "Rapid greasy grey-brown lesions in cool wet weather. Can destroy a crop in days. Follow the KVK late-blight schedule; do not save seed from blighted fruit.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Tomato — late blight",
+        "what": "Rapid greasy grey-brown lesions in cool wet weather. Can destroy a crop in days. Follow the KVK late-blight schedule; do not save seed from blighted fruit.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Tomato___Early_blight": {
+      "en": {
+        "name": "Tomato — early blight",
+        "what": "Target-spot brown lesions with rings on older leaves. Mulch, avoid evening overhead irrigation, stake plants.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Tomato — early blight",
+        "what": "Target-spot brown lesions with rings on older leaves. Mulch, avoid evening overhead irrigation, stake plants.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Tomato — early blight",
+        "what": "Target-spot brown lesions with rings on older leaves. Mulch, avoid evening overhead irrigation, stake plants.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Tomato — early blight",
+        "what": "Target-spot brown lesions with rings on older leaves. Mulch, avoid evening overhead irrigation, stake plants.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "en": {
+        "name": "Tomato — yellow leaf curl virus",
+        "what": "Upward cupping, yellowing and stunting. Whitefly-borne; no cure in the plant. Rogue early, use tolerant hybrids and net nurseries.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Tomato — yellow leaf curl virus",
+        "what": "Upward cupping, yellowing and stunting. Whitefly-borne; no cure in the plant. Rogue early, use tolerant hybrids and net nurseries.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Tomato — yellow leaf curl virus",
+        "what": "Upward cupping, yellowing and stunting. Whitefly-borne; no cure in the plant. Rogue early, use tolerant hybrids and net nurseries.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Tomato — yellow leaf curl virus",
+        "what": "Upward cupping, yellowing and stunting. Whitefly-borne; no cure in the plant. Rogue early, use tolerant hybrids and net nurseries.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Tomato___Bacterial_spot": {
+      "en": {
+        "name": "Tomato / chilli — bacterial spot",
+        "what": "Small water-soaked spots that turn brown and ragged. Avoid working wet plants; use clean seed.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Tomato / chilli — bacterial spot",
+        "what": "Small water-soaked spots that turn brown and ragged. Avoid working wet plants; use clean seed.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Tomato / chilli — bacterial spot",
+        "what": "Small water-soaked spots that turn brown and ragged. Avoid working wet plants; use clean seed.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Tomato / chilli — bacterial spot",
+        "what": "Small water-soaked spots that turn brown and ragged. Avoid working wet plants; use clean seed.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Tomato___healthy": {
+      "en": {
+        "name": "Tomato — no disease detected (healthy)",
+        "what": "Continue scouting after rain and at fruit set.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Tomato — no disease detected (healthy)",
+        "what": "Continue scouting after rain and at fruit set.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Tomato — no disease detected (healthy)",
+        "what": "Continue scouting after rain and at fruit set.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Tomato — no disease detected (healthy)",
+        "what": "Continue scouting after rain and at fruit set.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Potato___Late_blight": {
+      "en": {
+        "name": "Potato — late blight",
+        "what": "The classic cool-wet weather killer of potato. Follow the state blight advisory the same day. Do not store blighted tubers.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Potato — late blight",
+        "what": "The classic cool-wet weather killer of potato. Follow the state blight advisory the same day. Do not store blighted tubers.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Potato — late blight",
+        "what": "The classic cool-wet weather killer of potato. Follow the state blight advisory the same day. Do not store blighted tubers.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Potato — late blight",
+        "what": "The classic cool-wet weather killer of potato. Follow the state blight advisory the same day. Do not store blighted tubers.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Potato___Early_blight": {
+      "en": {
+        "name": "Potato — early blight",
+        "what": "Concentric brown lesions on older leaves. Ask KVK before spraying.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Potato — early blight",
+        "what": "Concentric brown lesions on older leaves. Ask KVK before spraying.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Potato — early blight",
+        "what": "Concentric brown lesions on older leaves. Ask KVK before spraying.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Potato — early blight",
+        "what": "Concentric brown lesions on older leaves. Ask KVK before spraying.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Potato___healthy": {
+      "en": {
+        "name": "Potato — no disease detected (healthy)",
+        "what": "Keep a blight watch in foggy or rainy weeks.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Potato — no disease detected (healthy)",
+        "what": "Keep a blight watch in foggy or rainy weeks.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Potato — no disease detected (healthy)",
+        "what": "Keep a blight watch in foggy or rainy weeks.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Potato — no disease detected (healthy)",
+        "what": "Keep a blight watch in foggy or rainy weeks.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Apple___Apple_scab": {
+      "en": {
+        "name": "Apple — scab",
+        "what": "Olive-black spots on leaves and fruit. Follow the local horticulture spray calendar; sanitation of fallen leaves helps.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Apple — scab",
+        "what": "Olive-black spots on leaves and fruit. Follow the local horticulture spray calendar; sanitation of fallen leaves helps.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Apple — scab",
+        "what": "Olive-black spots on leaves and fruit. Follow the local horticulture spray calendar; sanitation of fallen leaves helps.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Apple — scab",
+        "what": "Olive-black spots on leaves and fruit. Follow the local horticulture spray calendar; sanitation of fallen leaves helps.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Apple___Cedar_apple_rust": {
+      "en": {
+        "name": "Apple — cedar-apple rust",
+        "what": "Yellow-orange leaf spots. Ask the horticulture officer about approved products and alternate hosts.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Apple — cedar-apple rust",
+        "what": "Yellow-orange leaf spots. Ask the horticulture officer about approved products and alternate hosts.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Apple — cedar-apple rust",
+        "what": "Yellow-orange leaf spots. Ask the horticulture officer about approved products and alternate hosts.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Apple — cedar-apple rust",
+        "what": "Yellow-orange leaf spots. Ask the horticulture officer about approved products and alternate hosts.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Apple___healthy": {
+      "en": {
+        "name": "Apple — no disease detected (healthy)",
+        "what": "Continue scouting in wet spring weather.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Apple — no disease detected (healthy)",
+        "what": "Continue scouting in wet spring weather.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Apple — no disease detected (healthy)",
+        "what": "Continue scouting in wet spring weather.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Apple — no disease detected (healthy)",
+        "what": "Continue scouting in wet spring weather.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Grape___Black_rot": {
+      "en": {
+        "name": "Grapes — black rot",
+        "what": "Red-brown leaf spots and shrinking black fruit. Sanitation plus approved sprays only on the local grape schedule.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Grapes — black rot",
+        "what": "Red-brown leaf spots and shrinking black fruit. Sanitation plus approved sprays only on the local grape schedule.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Grapes — black rot",
+        "what": "Red-brown leaf spots and shrinking black fruit. Sanitation plus approved sprays only on the local grape schedule.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Grapes — black rot",
+        "what": "Red-brown leaf spots and shrinking black fruit. Sanitation plus approved sprays only on the local grape schedule.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Grape___healthy": {
+      "en": {
+        "name": "Grapes — no disease detected (healthy)",
+        "what": "Maintain canopy air flow and the local spray diary.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Grapes — no disease detected (healthy)",
+        "what": "Maintain canopy air flow and the local spray diary.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Grapes — no disease detected (healthy)",
+        "what": "Maintain canopy air flow and the local spray diary.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Grapes — no disease detected (healthy)",
+        "what": "Maintain canopy air flow and the local spray diary.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Pepper,_bell___Bacterial_spot": {
+      "en": {
+        "name": "Chilli / bell pepper — bacterial spot",
+        "what": "Leaf and fruit scabs. Clean seed, avoid overhead irrigation.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Chilli / bell pepper — bacterial spot",
+        "what": "Leaf and fruit scabs. Clean seed, avoid overhead irrigation.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Chilli / bell pepper — bacterial spot",
+        "what": "Leaf and fruit scabs. Clean seed, avoid overhead irrigation.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Chilli / bell pepper — bacterial spot",
+        "what": "Leaf and fruit scabs. Clean seed, avoid overhead irrigation.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Pepper,_bell___healthy": {
+      "en": {
+        "name": "Chilli / bell pepper — no disease detected (healthy)",
+        "what": "Watch mites and thrips as well as leaf spots.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Chilli / bell pepper — no disease detected (healthy)",
+        "what": "Watch mites and thrips as well as leaf spots.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Chilli / bell pepper — no disease detected (healthy)",
+        "what": "Watch mites and thrips as well as leaf spots.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Chilli / bell pepper — no disease detected (healthy)",
+        "what": "Watch mites and thrips as well as leaf spots.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Squash___Powdery_mildew": {
+      "en": {
+        "name": "Cucurbits — powdery mildew",
+        "what": "White floury patches. Improve air flow; approved mildew products only if KVK advises.",
+        "action": "Harvest hygiene and water management often matter as much as a spray. Use only CIBRC-approved products from the local horticulture / KVK schedule, and respect the pre-harvest interval.",
+        "prevention": "Clean seedlings, rotation, not working in a wet field, resistant varieties where listed.",
+        "regions": "Indian kitchen gardens and commercial plots, including AP / Telangana fruit belts and north-Indian vegetable seasons."
+      },
+      "hi": {
+        "name": "Cucurbits — powdery mildew",
+        "what": "White floury patches. Improve air flow; approved mildew products only if KVK advises.",
+        "action": "साफ कटाई और पानी का प्रबंधन अक्सर छिड़काव जितना जरूरी है। केवल सीआईबीआरसी-अनुमोदित दवा स्थानीय अनुसूची से डालें, कटाई-पूर्व अंतराल रखें।",
+        "prevention": "स्वच्छ पौध, फसल चक्र, गीले खेत में काम न करना।",
+        "regions": "भारतीय बाग-सब्जी क्षेत्र।"
+      },
+      "te": {
+        "name": "Cucurbits — powdery mildew",
+        "what": "White floury patches. Improve air flow; approved mildew products only if KVK advises.",
+        "action": "పంటకోత పరిశుభ్రత, నీటి నిర్వహణ స్ప్రేంతే ముఖ్యం. CIBRC ఆమోదిత మందులను స్థానిక షెడ్యూల్ ప్రకారమే వాడండి, కోతకు ముందు విరామం పాటించండి.",
+        "prevention": "శుభ్రమైన నాట్లు, పంట మార్పిడి, తడి పొలంలో పని వద్దు.",
+        "regions": "భారతీయ కూరగాయలు, ఏపీ/తెలంగాణ పండ్ల ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "Cucurbits — powdery mildew",
+        "what": "White floury patches. Improve air flow; approved mildew products only if KVK advises.",
+        "action": "ਸਾਫ਼ ਕਟਾਈ ਅਤੇ ਪਾਣੀ ਪ੍ਰਬੰਧ ਅਕਸਰ ਛਿੜਕਾਅ ਜਿੰਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਿਰਫ਼ ਸੀਆਈਬੀਆਰਸੀ-ਮਨਜ਼ੂਰ ਦਵਾਈ ਸਥਾਨਕ ਤਹਿਤ ਵਰਤੋ, ਕਟਾਈ-ਪੂਰਵ ਅੰਤਰਾਲ ਰੱਖੋ।",
+        "prevention": "ਸਾਫ਼ ਪੌਦ, ਫਸਲ ਚੱਕਰ, ਗਿੱਲੇ ਖੇਤ ਵਿੱਚ ਕੰਮ ਨਾ ਕਰਨਾ।",
+        "regions": "ਭਾਰਤੀ ਸਬਜ਼ੀ ਅਤੇ ਫਲ ਖੇਤਰ।"
+      }
+    },
+    "Pest___rice_leaf_roller": {
+      "en": {
+        "name": "Pest — rice leaf roller / leaf folder",
+        "what": "Leaves folded and scraped from inside. Hand-pick in small plots; use KVK thresholds before any insecticide.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — rice leaf roller / leaf folder",
+        "what": "Leaves folded and scraped from inside. Hand-pick in small plots; use KVK thresholds before any insecticide.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — rice leaf roller / leaf folder",
+        "what": "Leaves folded and scraped from inside. Hand-pick in small plots; use KVK thresholds before any insecticide.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — rice leaf roller / leaf folder",
+        "what": "Leaves folded and scraped from inside. Hand-pick in small plots; use KVK thresholds before any insecticide.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___rice_leaf_caterpillar": {
+      "en": {
+        "name": "Pest — rice leaf caterpillar",
+        "what": "Chewed leaves and caterpillars in the canopy. Scout; avoid prophylactic sprays.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — rice leaf caterpillar",
+        "what": "Chewed leaves and caterpillars in the canopy. Scout; avoid prophylactic sprays.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — rice leaf caterpillar",
+        "what": "Chewed leaves and caterpillars in the canopy. Scout; avoid prophylactic sprays.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — rice leaf caterpillar",
+        "what": "Chewed leaves and caterpillars in the canopy. Scout; avoid prophylactic sprays.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___yellow_rice_borer": {
+      "en": {
+        "name": "Pest — yellow rice stem borer",
+        "what": "Dead hearts in the vegetative stage and white heads at heading. Traps, resistant varieties, and Trichogramma where the state programme supports it.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — yellow rice stem borer",
+        "what": "Dead hearts in the vegetative stage and white heads at heading. Traps, resistant varieties, and Trichogramma where the state programme supports it.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — yellow rice stem borer",
+        "what": "Dead hearts in the vegetative stage and white heads at heading. Traps, resistant varieties, and Trichogramma where the state programme supports it.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — yellow rice stem borer",
+        "what": "Dead hearts in the vegetative stage and white heads at heading. Traps, resistant varieties, and Trichogramma where the state programme supports it.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___asiatic_rice_borer": {
+      "en": {
+        "name": "Pest — Asiatic rice borer",
+        "what": "Stem-borer damage in rice. Confirm the species and follow the rice IPM threshold.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — Asiatic rice borer",
+        "what": "Stem-borer damage in rice. Confirm the species and follow the rice IPM threshold.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — Asiatic rice borer",
+        "what": "Stem-borer damage in rice. Confirm the species and follow the rice IPM threshold.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — Asiatic rice borer",
+        "what": "Stem-borer damage in rice. Confirm the species and follow the rice IPM threshold.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___rice_gall_midge": {
+      "en": {
+        "name": "Pest — rice gall midge (silver shoot)",
+        "what": "Onion-like silvery shoots that do not make a panicle. Variety choice and planting date are the main tools.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — rice gall midge (silver shoot)",
+        "what": "Onion-like silvery shoots that do not make a panicle. Variety choice and planting date are the main tools.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — rice gall midge (silver shoot)",
+        "what": "Onion-like silvery shoots that do not make a panicle. Variety choice and planting date are the main tools.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — rice gall midge (silver shoot)",
+        "what": "Onion-like silvery shoots that do not make a panicle. Variety choice and planting date are the main tools.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___brown_plant_hopper": {
+      "en": {
+        "name": "Pest — brown planthopper (BPH)",
+        "what": "Hoppers at the base, sooty mould and hopper-burn patches. Do not apply a broad-spectrum pyrethroid that kills predators — this often causes a BPH flare-up. Follow the KVK hopper protocol.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — brown planthopper (BPH)",
+        "what": "Hoppers at the base, sooty mould and hopper-burn patches. Do not apply a broad-spectrum pyrethroid that kills predators — this often causes a BPH flare-up. Follow the KVK hopper protocol.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — brown planthopper (BPH)",
+        "what": "Hoppers at the base, sooty mould and hopper-burn patches. Do not apply a broad-spectrum pyrethroid that kills predators — this often causes a BPH flare-up. Follow the KVK hopper protocol.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — brown planthopper (BPH)",
+        "what": "Hoppers at the base, sooty mould and hopper-burn patches. Do not apply a broad-spectrum pyrethroid that kills predators — this often causes a BPH flare-up. Follow the KVK hopper protocol.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___white_backed_plant_hopper": {
+      "en": {
+        "name": "Pest — white-backed planthopper",
+        "what": "Similar to BPH. Same caution against unnecessary insecticides.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — white-backed planthopper",
+        "what": "Similar to BPH. Same caution against unnecessary insecticides.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — white-backed planthopper",
+        "what": "Similar to BPH. Same caution against unnecessary insecticides.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — white-backed planthopper",
+        "what": "Similar to BPH. Same caution against unnecessary insecticides.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___small_brown_plant_hopper": {
+      "en": {
+        "name": "Pest — small brown planthopper",
+        "what": "Hopper at the rice base. Follow the local hopper advisory; protect natural enemies.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — small brown planthopper",
+        "what": "Hopper at the rice base. Follow the local hopper advisory; protect natural enemies.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — small brown planthopper",
+        "what": "Hopper at the rice base. Follow the local hopper advisory; protect natural enemies.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — small brown planthopper",
+        "what": "Hopper at the rice base. Follow the local hopper advisory; protect natural enemies.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___rice_leafhopper": {
+      "en": {
+        "name": "Pest — rice leafhopper",
+        "what": "Leafhoppers can also spread tungro. Manage only at thresholds; do not spray ‘just in case’.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — rice leafhopper",
+        "what": "Leafhoppers can also spread tungro. Manage only at thresholds; do not spray ‘just in case’.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — rice leafhopper",
+        "what": "Leafhoppers can also spread tungro. Manage only at thresholds; do not spray ‘just in case’.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — rice leafhopper",
+        "what": "Leafhoppers can also spread tungro. Manage only at thresholds; do not spray ‘just in case’.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___Rice_Stemfly": {
+      "en": {
+        "name": "Pest — rice stem fly",
+        "what": "Dead or dying tillers from stem-mining flies. Confirm the insect before spraying.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — rice stem fly",
+        "what": "Dead or dying tillers from stem-mining flies. Confirm the insect before spraying.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — rice stem fly",
+        "what": "Dead or dying tillers from stem-mining flies. Confirm the insect before spraying.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — rice stem fly",
+        "what": "Dead or dying tillers from stem-mining flies. Confirm the insect before spraying.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___paddy_stem_maggot": {
+      "en": {
+        "name": "Pest — paddy stem maggot",
+        "what": "Stem-mining damage in paddy. Cultural control and thresholds first.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — paddy stem maggot",
+        "what": "Stem-mining damage in paddy. Cultural control and thresholds first.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — paddy stem maggot",
+        "what": "Stem-mining damage in paddy. Cultural control and thresholds first.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — paddy stem maggot",
+        "what": "Stem-mining damage in paddy. Cultural control and thresholds first.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___army_worm": {
+      "en": {
+        "name": "Pest — armyworm",
+        "what": "Defoliation, often in patches. Scout early; use approved products only if the threshold is crossed, preferably when larvae are small.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — armyworm",
+        "what": "Defoliation, often in patches. Scout early; use approved products only if the threshold is crossed, preferably when larvae are small.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — armyworm",
+        "what": "Defoliation, often in patches. Scout early; use approved products only if the threshold is crossed, preferably when larvae are small.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — armyworm",
+        "what": "Defoliation, often in patches. Scout early; use approved products only if the threshold is crossed, preferably when larvae are small.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___beet_army_worm": {
+      "en": {
+        "name": "Pest — beet armyworm",
+        "what": "A generalist defoliator. Confirm before spraying; follow the local IPM threshold.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — beet armyworm",
+        "what": "A generalist defoliator. Confirm before spraying; follow the local IPM threshold.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — beet armyworm",
+        "what": "A generalist defoliator. Confirm before spraying; follow the local IPM threshold.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — beet armyworm",
+        "what": "A generalist defoliator. Confirm before spraying; follow the local IPM threshold.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___corn_borer": {
+      "en": {
+        "name": "Pest — maize / corn borer",
+        "what": "Dead heart or broken tassels / tunnels in the stem or cob. Timed scouting at the right crop stage matters more than a late spray.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — maize / corn borer",
+        "what": "Dead heart or broken tassels / tunnels in the stem or cob. Timed scouting at the right crop stage matters more than a late spray.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — maize / corn borer",
+        "what": "Dead heart or broken tassels / tunnels in the stem or cob. Timed scouting at the right crop stage matters more than a late spray.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — maize / corn borer",
+        "what": "Dead heart or broken tassels / tunnels in the stem or cob. Timed scouting at the right crop stage matters more than a late spray.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___aphids": {
+      "en": {
+        "name": "Pest — aphids",
+        "what": "Clusters of soft-bodied insects and honeydew. Often held by natural enemies; spray only at the KVK threshold.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — aphids",
+        "what": "Clusters of soft-bodied insects and honeydew. Often held by natural enemies; spray only at the KVK threshold.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — aphids",
+        "what": "Clusters of soft-bodied insects and honeydew. Often held by natural enemies; spray only at the KVK threshold.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — aphids",
+        "what": "Clusters of soft-bodied insects and honeydew. Often held by natural enemies; spray only at the KVK threshold.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___english_grain_aphid": {
+      "en": {
+        "name": "Pest — grain aphid",
+        "what": "Aphids on wheat ears and leaves. Check thresholds around heading; protect beneficials.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — grain aphid",
+        "what": "Aphids on wheat ears and leaves. Check thresholds around heading; protect beneficials.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — grain aphid",
+        "what": "Aphids on wheat ears and leaves. Check thresholds around heading; protect beneficials.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — grain aphid",
+        "what": "Aphids on wheat ears and leaves. Check thresholds around heading; protect beneficials.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___bird_cherry-oataphid": {
+      "en": {
+        "name": "Pest — bird cherry-oat aphid",
+        "what": "Aphids on cereals. Follow the local wheat IPM threshold.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — bird cherry-oat aphid",
+        "what": "Aphids on cereals. Follow the local wheat IPM threshold.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — bird cherry-oat aphid",
+        "what": "Aphids on cereals. Follow the local wheat IPM threshold.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — bird cherry-oat aphid",
+        "what": "Aphids on cereals. Follow the local wheat IPM threshold.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___green_bug": {
+      "en": {
+        "name": "Pest — green bug / cereal aphid",
+        "what": "Yellowing patches from cereal aphids. Confirm and use thresholds.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — green bug / cereal aphid",
+        "what": "Yellowing patches from cereal aphids. Confirm and use thresholds.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — green bug / cereal aphid",
+        "what": "Yellowing patches from cereal aphids. Confirm and use thresholds.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — green bug / cereal aphid",
+        "what": "Yellowing patches from cereal aphids. Confirm and use thresholds.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___wheat_blossom_midge": {
+      "en": {
+        "name": "Pest — wheat blossom midge",
+        "what": "Damaged wheat florets and shrivelled grain. Planting date and variety help; ask KVK about local risk.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — wheat blossom midge",
+        "what": "Damaged wheat florets and shrivelled grain. Planting date and variety help; ask KVK about local risk.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — wheat blossom midge",
+        "what": "Damaged wheat florets and shrivelled grain. Planting date and variety help; ask KVK about local risk.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — wheat blossom midge",
+        "what": "Damaged wheat florets and shrivelled grain. Planting date and variety help; ask KVK about local risk.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___wheat_sawfly": {
+      "en": {
+        "name": "Pest — wheat sawfly",
+        "what": "Stems that lodge from internal sawfly larvae. Cultural control and resistant varieties matter.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — wheat sawfly",
+        "what": "Stems that lodge from internal sawfly larvae. Cultural control and resistant varieties matter.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — wheat sawfly",
+        "what": "Stems that lodge from internal sawfly larvae. Cultural control and resistant varieties matter.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — wheat sawfly",
+        "what": "Stems that lodge from internal sawfly larvae. Cultural control and resistant varieties matter.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___wheat_phloeothrips": {
+      "en": {
+        "name": "Pest — wheat thrips",
+        "what": "Silvery grain or leaf scarring from thrips. Confirm before spraying.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — wheat thrips",
+        "what": "Silvery grain or leaf scarring from thrips. Confirm before spraying.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — wheat thrips",
+        "what": "Silvery grain or leaf scarring from thrips. Confirm before spraying.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — wheat thrips",
+        "what": "Silvery grain or leaf scarring from thrips. Confirm before spraying.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Pest___black_cutworm": {
+      "en": {
+        "name": "Pest — black cutworm",
+        "what": "Young plants cut at the base. Evening scouting and bait / approved control only if needed.",
+        "action": "Identify hopper vs borer vs folder vs mite before buying a chemical. Follow the state IPM threshold. Use only a CIBRC-approved insecticide if a spray is truly needed, at the labelled dose, and avoid pyrethroid flare-ups of planthoppers.",
+        "prevention": "Recommended varieties, synchronized planting, alleyways in hopper areas, traps where recommended, and not spraying ‘just in case’.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane in Andhra Pradesh, Telangana, Punjab and Haryana."
+      },
+      "hi": {
+        "name": "Pest — black cutworm",
+        "what": "Young plants cut at the base. Evening scouting and bait / approved control only if needed.",
+        "action": "रसायन से पहले फुदका, छेदक या पत्ती-खाने वाला कीट पक्का करें। राज्य आईपीएम सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें। धान पर अनावश्यक पायरेथ्रॉइड से बचें।",
+        "prevention": "अनुशंसित किस्में, एकसाथ रोपाई, अनावश्यक छिड़काव न करना।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "Pest — black cutworm",
+        "what": "Young plants cut at the base. Evening scouting and bait / approved control only if needed.",
+        "action": "రసాయనానికి ముందు హాపర్, తొలుచు పురుగు లేదా ఆకు తినే కీటకం గుర్తించండి. రాష్ట్ర IPM హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సిఫారసు రకాలు, సమకాలిక నాట్లు, అనవసర స్ప్రేలు వద్దు.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "Pest — black cutworm",
+        "what": "Young plants cut at the base. Evening scouting and bait / approved control only if needed.",
+        "action": "ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਫੁੱਦਕਾ, ਛੇਦਕ ਜਾਂ ਪੱਤਾ-ਖਾਣ ਵਾਲਾ ਕੀੜਾ ਪੱਕਾ ਕਰੋ। ਰਾਜ ਆਈਪੀਐਮ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਇੱਕਠੀ ਰੋਪਾਈ, ਬੇਲੋੜੀ ਸਪਰੇਅ ਨਾ ਕਰੋ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    }
+  },
+  "fallbacks": {
+    "Wheat": {
+      "en": {
+        "name": "Wheat — general field guidance",
+        "what": "Exact disease card not found; treat this as a wheat leaf or ear photo and confirm with KVK before spraying.",
+        "action": "Scout for yellow rust in cool weeks, brown rust as it warms, powdery mildew in dense canopies, and Fusarium on the ear in wet flowering weather. If the ear is scabby, treat it as a food-safety question. Do not invent a fungicide dose.",
+        "prevention": "Recommended varieties for Punjab, Haryana and UP, clean seed, balanced fertility, weekly walks in January–March.",
+        "regions": "Punjab, Haryana, western UP and other Indian wheat belts."
+      },
+      "hi": {
+        "name": "गेहूँ — सामान्य सलाह",
+        "what": "सटीक कार्ड नहीं मिला। छिड़काव से पहले केवीके से पुष्टि करें।",
+        "action": "ठंड में पीला रतुआ, गर्मी बढ़ने पर भूरा रतुआ, गीले फूलों में फ्यूजेरियम देखें। मात्रा का अंदाज़ा न लगाएँ।",
+        "prevention": "अनुशंसित किस्में, स्वच्छ बीज, साप्ताहिक निगरानी।",
+        "regions": "पंजाब, हरियाणा, पश्चिमी यूपी।"
+      },
+      "te": {
+        "name": "గోధుమ — సాధారణ సలహా",
+        "what": "ఖచ్చితమైన కార్డు లేదు. స్ప్రేకు ముందు KVKతో నిర్ధారించండి.",
+        "action": "చల్లని వారాల్లో పసుపు తుప్పు, వేడి పెరిగితే గోధుమరంగు తుప్పు, తేమగా పుష్పిస్తే ఫ్యూజేరియం చూడండి.",
+        "prevention": "సిఫారసు రకాలు, శుభ్రమైన విత్తనం, వారం వారం పరిశీలన.",
+        "regions": "పంజాబ్, హర్యానా, పశ్చిమ యూపీ."
+      },
+      "pa": {
+        "name": "ਕਣਕ — ਆਮ ਸਲਾਹ",
+        "what": "ਸਹੀ ਕਾਰਡ ਨਹੀਂ ਮਿਲਿਆ। ਛਿੜਕਾਅ ਤੋਂ ਪਹਿਲਾਂ ਕੇਵੀਕੇ ਤੋਂ ਪੁਸ਼ਟੀ ਕਰੋ।",
+        "action": "ਠੰਡ ਵਿੱਚ ਪੀਲਾ ਰਤੂਆ, ਗਰਮੀ ਵਧਣ ਤੇ ਭੂਰਾ ਰਤੂਆ, ਗਿੱਲੇ ਫੁੱਲਾਂ ਵਿੱਚ ਫਿਊਜ਼ੇਰਿਯਮ ਵੇਖੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸਾਫ਼ ਬੀਜ, ਹਫ਼ਤਾਵਾਰੀ ਨਿਗਰਾਨੀ।",
+        "regions": "ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਪੱਛਮੀ ਯੂਪੀ।"
+      }
+    },
+    "Rice": {
+      "en": {
+        "name": "Rice — general field guidance",
+        "what": "Exact card not found; confirm with KVK if you plan to spray.",
+        "action": "Separate blast (fungus), bacterial blight (bacterium — a fungicide will not cure it), tungro (virus / hopper) and hopper burn. Fix water and nitrogen first for brown spot and sheath blight.",
+        "prevention": "Recommended varieties for AP, Telangana, Punjab and Haryana, certified seed, clean irrigation water.",
+        "regions": "Andhra Pradesh, Telangana, Odisha, Punjab, Haryana."
+      },
+      "hi": {
+        "name": "धान — सामान्य सलाह",
+        "what": "सटीक कार्ड नहीं मिला। छिड़काव से पहले केवीके से पुष्टि करें।",
+        "action": "ब्लास्ट, बैक्टीरियल ब्लाइट, टुंगरो और फुदका अलग पहचानें।",
+        "prevention": "अनुशंसित किस्में, प्रमाणित बीज।",
+        "regions": "आंध्र, तेलंगाना, पंजाब, हरियाणा।"
+      },
+      "te": {
+        "name": "వరి — సాధారణ సలహా",
+        "what": "ఖచ్చితమైన కార్డు లేదు. స్ప్రేకు ముందు KVKతో నిర్ధారించండి.",
+        "action": "బ్లాస్ట్, బాక్టీరియల్ బ్లైట్, టుంగ్రో, హాపర్‌ను వేరుగా గుర్తించండి.",
+        "prevention": "సిఫారసు రకాలు, ధృవీకృత విత్తనం.",
+        "regions": "ఆంధ్రప్రదేశ్, తెలంగాణ, పంజాబ్, హర్యానా."
+      },
+      "pa": {
+        "name": "ਝੋਨਾ — ਆਮ ਸਲਾਹ",
+        "what": "ਸਹੀ ਕਾਰਡ ਨਹੀਂ ਮਿਲਿਆ। ਛਿੜਕਾਅ ਤੋਂ ਪਹਿਲਾਂ ਕੇਵੀਕੇ ਤੋਂ ਪੁਸ਼ਟੀ ਕਰੋ।",
+        "action": "ਬਲਾਸਟ, ਬੈਕਟੀਰੀਅਲ ਬਲਾਈਟ, ਟੁੰਗਰੋ ਅਤੇ ਫੁੱਦਕਾ ਵੱਖਰੇ ਪਛਾਣੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਪ੍ਰਮਾਣਿਤ ਬੀਜ।",
+        "regions": "ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ, ਪੰਜਾਬ, ਹਰਿਆਣਾ।"
+      }
+    },
+    "Sugarcane": {
+      "en": {
+        "name": "Sugarcane — general field guidance",
+        "what": "Do not take setts from a symptomatic clump.",
+        "action": "Split a suspect cane to check for the red-and-white stain of red rot. Virus and phytoplasma suspects need clean seed, not a fungicide. Ask the cane officer / KVK.",
+        "prevention": "Certified setts, sett treatment, limited ratoons, borer IPM, drainage.",
+        "regions": "UP, Maharashtra, Andhra Pradesh, Telangana, Tamil Nadu."
+      },
+      "hi": {
+        "name": "गन्ना — सामान्य सलाह",
+        "what": "लक्षण वाले गुच्छे से सेट न लें।",
+        "action": "संदिग्ध गन्ना चीरकर लाल सड़न देखें। विषाणु संदेह पर फफूंदनाशी नहीं, स्वच्छ बीज चाहिए।",
+        "prevention": "प्रमाणित सेट, सीमित पेड़ी, छेदक आईपीएम।",
+        "regions": "यूपी, महाराष्ट्र, आंध्र, तेलंगाना।"
+      },
+      "te": {
+        "name": "చెరకు — సాధారణ సలహా",
+        "what": "లక్షణాలున్న గుత్తి నుంచి సెట్లు తీసుకోవద్దు.",
+        "action": "అనుమానిత కాండాన్ని చీల్చి ఎర్ర కుళ్ళు చూడండి. వైరస్ అనుమానం ఉంటే శుభ్రమైన విత్తనం కావాలి, శిలీంద్రనాశిని కాదు.",
+        "prevention": "ధృవీకృత సెట్లు, పరిమిత రటూన్లు.",
+        "regions": "యూపీ, మహారాష్ట్ర, ఏపీ, తెలంగాణ."
+      },
+      "pa": {
+        "name": "ਗੰਨਾ — ਆਮ ਸਲਾਹ",
+        "what": "ਲੱਛਣ ਵਾਲੇ ਗੁੱਛੇ ਤੋਂ ਸੈੱਟ ਨਾ ਲਓ।",
+        "action": "ਸ਼ੱਕੀ ਗੰਨਾ ਚੀਰ ਕੇ ਲਾਲ ਸੜਨ ਵੇਖੋ। ਵਿਸ਼ਾਣੂ ਸ਼ੱਕ ਹੋਵੇ ਤਾਂ ਸਾਫ਼ ਬੀਜ ਚਾਹੀਦਾ ਹੈ, ਫਫੂੰਦਨਾਸ਼ਕ ਨਹੀਂ।",
+        "prevention": "ਪ੍ਰਮਾਣਿਤ ਸੈੱਟ, ਸੀਮਤ ਪੇੜੀ।",
+        "regions": "ਯੂਪੀ, ਮਹਾਰਾਸ਼ਟਰ, ਆਂਧਰਾ, ਤੇਲੰਗਾਨਾ।"
+      }
+    },
+    "Corn": {
+      "en": {
+        "name": "Maize — general field guidance",
+        "what": "Confirm blight vs rust vs nutrient streak before spraying.",
+        "action": "Ask KVK if lesions reach the ear leaf early. Residue rotation helps blight.",
+        "prevention": "Recommended hybrids and rotation with wheat, rice or legumes.",
+        "regions": "Indian maize belts including Punjab, Haryana, UP, AP and Telangana."
+      },
+      "hi": {
+        "name": "मक्का — सामान्य सलाह",
+        "what": "छिड़काव से पहले झुलसा, रतुआ या पोषण प्रभाव पहचानें।",
+        "action": "दाग बाली पत्ती तक जल्दी पहुँचें तो केवीके से पूछें।",
+        "prevention": "अनुशंसित हाइब्रिड और फसल चक्र।",
+        "regions": "भारतीय मक्का क्षेत्र।"
+      },
+      "te": {
+        "name": "మొక్కజొన్న — సాధారణ సలహా",
+        "what": "స్ప్రేకు ముందు బ్లైట్, తుప్పు లేదా పోషక లోపం గుర్తించండి.",
+        "action": "మచ్చలు కంకి ఆకుకు త్వరగా చేరితే KVKని అడగండి.",
+        "prevention": "సిఫారసు హైబ్రిడ్లు, పంట మార్పిడి.",
+        "regions": "భారత మొక్కజొన్న ప్రాంతాలు."
+      },
+      "pa": {
+        "name": "ਮੱਕੀ — ਆਮ ਸਲਾਹ",
+        "what": "ਛਿੜਕਾਅ ਤੋਂ ਪਹਿਲਾਂ ਝੁਲਸ, ਰਤੂਆ ਜਾਂ ਪੋਸ਼ਣ ਪਛਾਣੋ।",
+        "action": "ਧੱਬੇ ਸਿੱਟਾ-ਪੱਤੇ ਤੱਕ ਜਲਦੀ ਪਹੁੰਚਣ ਤੇ ਕੇਵੀਕੇ ਤੋਂ ਪੁੱਛੋ।",
+        "prevention": "ਸਿਫਾਰਸ਼ੀ ਹਾਈਬ੍ਰਿਡ ਅਤੇ ਫਸਲ ਚੱਕਰ।",
+        "regions": "ਭਾਰਤੀ ਮੱਕੀ ਪੱਟੀ।"
+      }
+    },
+    "Pests": {
+      "en": {
+        "name": "Field pest — general IPM guidance",
+        "what": "A pest is suspected but this exact species is not in the shortlist. Identify hopper vs borer vs defoliator vs mite before buying a chemical.",
+        "action": "Follow the local economic threshold. Use only a CIBRC-approved insecticide if needed, at the labelled dose. Avoid prophylactic pyrethroids on rice, which can flare planthoppers.",
+        "prevention": "Synchronized planting, traps where recommended, resistant varieties.",
+        "regions": "Cereal pest guidance prioritises rice, wheat, maize and sugarcane systems in India."
+      },
+      "hi": {
+        "name": "खेती का कीट — सामान्य आईपीएम",
+        "what": "इस सटीक प्रजाति का विस्तृत कार्ड नहीं है। रसायन से पहले कीट का प्रकार पहचानें।",
+        "action": "स्थानीय आर्थिक सीमा मानें। जरूरत हो तो ही अनुमोदित कीटनाशी लिखी मात्रा में डालें।",
+        "prevention": "एकसाथ रोपाई, अनुशंसित जाल, प्रतिरोधी किस्में।",
+        "regions": "भारतीय धान, गेहूँ, मक्का, गन्ना।"
+      },
+      "te": {
+        "name": "పొలం కీటకం — సాధారణ IPM",
+        "what": "ఈ జాతి కార్డు లేదు. రసాయనానికి ముందు కీటక రకాన్ని గుర్తించండి.",
+        "action": "స్థానిక ఆర్థిక హద్దు పాటించండి. అవసరమైతేనే CIBRC ఆమోదిత కీటకనాశిని లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "సమకాలిక నాట్లు, సిఫారసు ఉచ్చులు.",
+        "regions": "భారత వరి, గోధుమ, మొక్కజొన్న, చెరకు."
+      },
+      "pa": {
+        "name": "ਖੇਤ ਦਾ ਕੀੜਾ — ਆਮ ਆਈਪੀਐਮ",
+        "what": "ਇਸ ਪ੍ਰਜਾਤੀ ਦਾ ਵਿਸਥਾਰ ਕਾਰਡ ਨਹੀਂ ਹੈ। ਰਸਾਇਣ ਤੋਂ ਪਹਿਲਾਂ ਕੀੜੇ ਦੀ ਕਿਸਮ ਪਛਾਣੋ।",
+        "action": "ਸਥਾਨਕ ਆਰਥਿਕ ਹੱਦ ਮੰਨੋ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਕੀਟਨਾਸ਼ਕ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਇੱਕਠੀ ਰੋਪਾਈ, ਸਿਫਾਰਸ਼ੀ ਜਾਲ।",
+        "regions": "ਭਾਰਤੀ ਝੋਨਾ, ਕਣਕ, ਮੱਕੀ, ਗੰਨਾ।"
+      }
+    },
+    "generic": {
+      "en": {
+        "name": "General crop advisory",
+        "what": "The model proposed a class that does not yet have a detailed India-region card. Treat the diagnosis as provisional.",
+        "action": "Show this photo to the nearest KVK / extension officer before spraying. Use only CIBRC-approved products at labelled doses if a chemical is advised. This app will not invent a dose.",
+        "prevention": "Clean seed, recommended varieties, balanced fertilizer, weekly field walks.",
+        "regions": "Written for Indian smallholders; always prefer local SAU / KVK advice."
+      },
+      "hi": {
+        "name": "सामान्य फसल सलाह",
+        "what": "इस वर्ग का विस्तृत भारतीय कार्ड अभी नहीं है। निदान को अनंतिम मानें।",
+        "action": "छिड़काव से पहले यह फोटो नजदीकी केवीके को दिखाएँ। सलाह हो तो ही अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "स्वच्छ बीज, अनुशंसित किस्में, संतुलित खाद।",
+        "regions": "स्थानीय केवीके सलाह को प्राथमिकता दें।"
+      },
+      "te": {
+        "name": "సాధారణ పంట సలహా",
+        "what": "ఈ తరగతికి వివరమైన భారత కార్డు లేదు. నిర్ధారణను తాత్కాలికంగా తీసుకోండి.",
+        "action": "స్ప్రేకు ముందు ఈ ఫోటోను సమీప KVKకి చూపండి. సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "శుభ్రమైన విత్తనం, సిఫారసు రకాలు, సమతుల్య ఎరువులు.",
+        "regions": "స్థానిక KVK సలహాకు ప్రాధాన్యం ఇవ్వండి."
+      },
+      "pa": {
+        "name": "ਆਮ ਫਸਲ ਸਲਾਹ",
+        "what": "ਇਸ ਸ਼੍ਰੇਣੀ ਦਾ ਵਿਸਥਾਰ ਭਾਰਤੀ ਕਾਰਡ ਹਾਲੇ ਨਹੀਂ ਹੈ। ਪਛਾਣ ਨੂੰ ਅਸਥਾਈ ਮੰਨੋ।",
+        "action": "ਛਿੜਕਾਅ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਫੋਟੋ ਨਜ਼ਦੀਕੀ ਕੇਵੀਕੇ ਨੂੰ ਵਿਖਾਓ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਾਫ਼ ਬੀਜ, ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸੰਤੁਲਿਤ ਖਾਦ।",
+        "regions": "ਸਥਾਨਕ ਕੇਵੀਕੇ ਸਲਾਹ ਨੂੰ ਤਰਜੀਹ ਦਿਓ।"
+      }
+    },
+    "PearlMillet": {
+      "en": {
+        "name": "General crop advisory",
+        "what": "The model proposed a class that does not yet have a detailed India-region card. Treat the diagnosis as provisional.",
+        "action": "Show this photo to the nearest KVK / extension officer before spraying. Use only CIBRC-approved products at labelled doses if a chemical is advised. This app will not invent a dose.",
+        "prevention": "Clean seed, recommended varieties, balanced fertilizer, weekly field walks.",
+        "regions": "Written for Indian smallholders; always prefer local SAU / KVK advice."
+      },
+      "hi": {
+        "name": "सामान्य फसल सलाह",
+        "what": "इस वर्ग का विस्तृत भारतीय कार्ड अभी नहीं है। निदान को अनंतिम मानें।",
+        "action": "छिड़काव से पहले यह फोटो नजदीकी केवीके को दिखाएँ। सलाह हो तो ही अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "स्वच्छ बीज, अनुशंसित किस्में, संतुलित खाद।",
+        "regions": "स्थानीय केवीके सलाह को प्राथमिकता दें।"
+      },
+      "te": {
+        "name": "సాధారణ పంట సలహా",
+        "what": "ఈ తరగతికి వివరమైన భారత కార్డు లేదు. నిర్ధారణను తాత్కాలికంగా తీసుకోండి.",
+        "action": "స్ప్రేకు ముందు ఈ ఫోటోను సమీప KVKకి చూపండి. సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "శుభ్రమైన విత్తనం, సిఫారసు రకాలు, సమతుల్య ఎరువులు.",
+        "regions": "స్థానిక KVK సలహాకు ప్రాధాన్యం ఇవ్వండి."
+      },
+      "pa": {
+        "name": "ਆਮ ਫਸਲ ਸਲਾਹ",
+        "what": "ਇਸ ਸ਼੍ਰੇਣੀ ਦਾ ਵਿਸਥਾਰ ਭਾਰਤੀ ਕਾਰਡ ਹਾਲੇ ਨਹੀਂ ਹੈ। ਪਛਾਣ ਨੂੰ ਅਸਥਾਈ ਮੰਨੋ।",
+        "action": "ਛਿੜਕਾਅ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਫੋਟੋ ਨਜ਼ਦੀਕੀ ਕੇਵੀਕੇ ਨੂੰ ਵਿਖਾਓ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਾਫ਼ ਬੀਜ, ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸੰਤੁਲਿਤ ਖਾਦ।",
+        "regions": "ਸਥਾਨਕ ਕੇਵੀਕੇ ਸਲਾਹ ਨੂੰ ਤਰਜੀਹ ਦਿਓ।"
+      }
+    },
+    "Millets": {
+      "en": {
+        "name": "General crop advisory",
+        "what": "The model proposed a class that does not yet have a detailed India-region card. Treat the diagnosis as provisional.",
+        "action": "Show this photo to the nearest KVK / extension officer before spraying. Use only CIBRC-approved products at labelled doses if a chemical is advised. This app will not invent a dose.",
+        "prevention": "Clean seed, recommended varieties, balanced fertilizer, weekly field walks.",
+        "regions": "Written for Indian smallholders; always prefer local SAU / KVK advice."
+      },
+      "hi": {
+        "name": "सामान्य फसल सलाह",
+        "what": "इस वर्ग का विस्तृत भारतीय कार्ड अभी नहीं है। निदान को अनंतिम मानें।",
+        "action": "छिड़काव से पहले यह फोटो नजदीकी केवीके को दिखाएँ। सलाह हो तो ही अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "स्वच्छ बीज, अनुशंसित किस्में, संतुलित खाद।",
+        "regions": "स्थानीय केवीके सलाह को प्राथमिकता दें।"
+      },
+      "te": {
+        "name": "సాధారణ పంట సలహా",
+        "what": "ఈ తరగతికి వివరమైన భారత కార్డు లేదు. నిర్ధారణను తాత్కాలికంగా తీసుకోండి.",
+        "action": "స్ప్రేకు ముందు ఈ ఫోటోను సమీప KVKకి చూపండి. సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "శుభ్రమైన విత్తనం, సిఫారసు రకాలు, సమతుల్య ఎరువులు.",
+        "regions": "స్థానిక KVK సలహాకు ప్రాధాన్యం ఇవ్వండి."
+      },
+      "pa": {
+        "name": "ਆਮ ਫਸਲ ਸਲਾਹ",
+        "what": "ਇਸ ਸ਼੍ਰੇਣੀ ਦਾ ਵਿਸਥਾਰ ਭਾਰਤੀ ਕਾਰਡ ਹਾਲੇ ਨਹੀਂ ਹੈ। ਪਛਾਣ ਨੂੰ ਅਸਥਾਈ ਮੰਨੋ।",
+        "action": "ਛਿੜਕਾਅ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਫੋਟੋ ਨਜ਼ਦੀਕੀ ਕੇਵੀਕੇ ਨੂੰ ਵਿਖਾਓ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਾਫ਼ ਬੀਜ, ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸੰਤੁਲਿਤ ਖਾਦ।",
+        "regions": "ਸਥਾਨਕ ਕੇਵੀਕੇ ਸਲਾਹ ਨੂੰ ਤਰਜੀਹ ਦਿਓ।"
+      }
+    },
+    "Fruits_Vegetables_Others": {
+      "en": {
+        "name": "General crop advisory",
+        "what": "The model proposed a class that does not yet have a detailed India-region card. Treat the diagnosis as provisional.",
+        "action": "Show this photo to the nearest KVK / extension officer before spraying. Use only CIBRC-approved products at labelled doses if a chemical is advised. This app will not invent a dose.",
+        "prevention": "Clean seed, recommended varieties, balanced fertilizer, weekly field walks.",
+        "regions": "Written for Indian smallholders; always prefer local SAU / KVK advice."
+      },
+      "hi": {
+        "name": "सामान्य फसल सलाह",
+        "what": "इस वर्ग का विस्तृत भारतीय कार्ड अभी नहीं है। निदान को अनंतिम मानें।",
+        "action": "छिड़काव से पहले यह फोटो नजदीकी केवीके को दिखाएँ। सलाह हो तो ही अनुमोदित दवा लिखी मात्रा में डालें।",
+        "prevention": "स्वच्छ बीज, अनुशंसित किस्में, संतुलित खाद।",
+        "regions": "स्थानीय केवीके सलाह को प्राथमिकता दें।"
+      },
+      "te": {
+        "name": "సాధారణ పంట సలహా",
+        "what": "ఈ తరగతికి వివరమైన భారత కార్డు లేదు. నిర్ధారణను తాత్కాలికంగా తీసుకోండి.",
+        "action": "స్ప్రేకు ముందు ఈ ఫోటోను సమీప KVKకి చూపండి. సలహా ఉంటేనే CIBRC ఆమోదిత మందును లేబుల్ మోతాదులో వాడండి.",
+        "prevention": "శుభ్రమైన విత్తనం, సిఫారసు రకాలు, సమతుల్య ఎరువులు.",
+        "regions": "స్థానిక KVK సలహాకు ప్రాధాన్యం ఇవ్వండి."
+      },
+      "pa": {
+        "name": "ਆਮ ਫਸਲ ਸਲਾਹ",
+        "what": "ਇਸ ਸ਼੍ਰੇਣੀ ਦਾ ਵਿਸਥਾਰ ਭਾਰਤੀ ਕਾਰਡ ਹਾਲੇ ਨਹੀਂ ਹੈ। ਪਛਾਣ ਨੂੰ ਅਸਥਾਈ ਮੰਨੋ।",
+        "action": "ਛਿੜਕਾਅ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਫੋਟੋ ਨਜ਼ਦੀਕੀ ਕੇਵੀਕੇ ਨੂੰ ਵਿਖਾਓ। ਸਲਾਹ ਹੋਵੇ ਤਾਂ ਹੀ ਮਨਜ਼ੂਰ ਦਵਾਈ ਲਿਖੀ ਮਾਤਰਾ ਵਿੱਚ ਵਰਤੋ।",
+        "prevention": "ਸਾਫ਼ ਬੀਜ, ਸਿਫਾਰਸ਼ੀ ਕਿਸਮਾਂ, ਸੰਤੁਲਿਤ ਖਾਦ।",
+        "regions": "ਸਥਾਨਕ ਕੇਵੀਕੇ ਸਲਾਹ ਨੂੰ ਤਰਜੀਹ ਦਿਓ।"
+      }
+    }
+  }
+}

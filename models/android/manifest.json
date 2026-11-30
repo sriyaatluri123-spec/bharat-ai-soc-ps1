@@ -1,0 +1,25 @@
+{
+  "vision_onnx": "crop_pest_vision_int8.onnx",
+  "input": {
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "layout": "NCHW",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "output": "logits",
+  "notes": "Copy this folder to the phone. Termux: pip install onnxruntime opencv-python-headless flask, then run app/app.py. ExecuTorch demo: use the .pte if export succeeds below."
+}

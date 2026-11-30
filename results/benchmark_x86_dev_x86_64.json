@@ -1,0 +1,22 @@
+{
+  "platform": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "python": "3.13.5",
+    "tag": "x86_dev"
+  },
+  "backend": "onnxint8",
+  "n_classes": 167,
+  "n_runs": 30,
+  "latency_ms": {
+    "mean": 5.62190369983,
+    "p50": 5.597467999905348,
+    "p90": 5.964887999653001,
+    "min": 5.221487999733654,
+    "max": 6.3503330002276925
+  },
+  "rss_mb": 92.4296875,
+  "note": "Measured on an x86 development laptop/server. NOT a submission Arm figure. Re-run this script on an Arm Android phone (Termux) or a Raspberry Pi 5 and replace [TO MEASURE ON ARM] in the report.",
+  "power_watts": "[TO MEASURE ON ARM]",
+  "battery_or_hat_notes": "[TO MEASURE ON ARM]"
+}
